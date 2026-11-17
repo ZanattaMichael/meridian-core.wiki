@@ -25,6 +25,7 @@
 - [Conformance matrix](Reference-Conformance-matrix)
 - [Compatibility](Reference-Compatibility)
 - [Compile rules reference](Reference-Compile-rules)
+- [Modules](Reference-Modules)
 - [The Meridian language](Reference-Dsl)
   - [Conditions: when and runtimeWhen](Reference-Dsl-Conditions)
   - [The configuration management flavour](Reference-Dsl-Configuration-management)
