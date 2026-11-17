@@ -38,7 +38,8 @@ byte. The reasons, the layout and the order of work are in
 
 | Start here | |
 |---|---|
-| [Install](Quickstart-Install) | build Meridian, and what each target needs |
+| [Install](Quickstart-Install) | install a release or build from source, check what you downloaded, and what each target needs |
+| [Meridian on Windows](Quickstart-Windows) | what is different on Windows, and which targets make sense there |
 | [Your first ResourceSet](Quickstart-First-resourceset) | one document, from validate to apply, and the same document on another tool |
 | [A two-stage workflow](Quickstart-First-two-stage) | one tool creates a machine, another configures it |
 | [Worked workflows](Quickstart-Workflows) | seven workflows across every target: three tiers on four tools, a cluster platform, a golden image, Windows on Azure, an edge site, one file for every environment, and one file for every customer |
@@ -60,6 +61,7 @@ byte. The reasons, the layout and the order of work are in
 | Reference | |
 |---|---|
 | [The `meridian` command](Reference-Cli) | commands, options, exit status |
+| [Plugin signatures](Reference-Plugin-signatures) | how `meridian` decides a plugin may be started, trusting a plugin from elsewhere, and signing your own |
 | [Policy checks](Reference-Policy) | asking a policy before a change is made: the options, the input a policy sees, Rego with Open Policy Agent, and how to write an engine |
 | [State, runs and backends](Reference-State) | what Meridian keeps about its runs, the events, and how to write a state backend |
 | [The Meridian language](Reference-Dsl) | every field of a document, what it must hold, and which check happens when |
@@ -107,6 +109,7 @@ plugins.
 | [Writing a plugin](Contributing-Writing-a-plugin) | add a tool to Meridian, step by step, starting from a template that already works |
 | [How Meridian is tested](Contributing-Testing) | unit tests and golden files, property tests, cross-target conformance, examples, coverage; and how to add to each |
 | [Real-tool tests](Contributing-Real-tool-tests) | what each target is tested against for real, what that proves and what it cannot, and the settings the Azure job needs |
+| [Releasing](Contributing-Releasing) | what the release pipeline builds and checks, the settings a release needs, and the steps to cut one |
 | [Code of Conduct](https://github.com/ZanattaMichael/meridian-core/blob/main/CODE_OF_CONDUCT.md) | how we treat each other |
 
 Security reports go through [`SECURITY.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/SECURITY.md), not the issue tracker.

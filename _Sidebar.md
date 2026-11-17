@@ -8,6 +8,7 @@
 - [Your first ResourceSet](Quickstart-First-resourceset)
 - [A two-stage workflow](Quickstart-First-two-stage)
 - [Worked workflows](Quickstart-Workflows)
+- [Meridian on Windows](Quickstart-Windows)
 
 **Concepts**
 
@@ -28,6 +29,7 @@
 - [Compatibility](Reference-Compatibility)
 - [Compile rules reference](Reference-Compile-rules)
 - [Modules](Reference-Modules)
+- [Plugin signatures](Reference-Plugin-signatures)
 - [Policy checks](Reference-Policy)
 - [State, runs and backends](Reference-State)
 - [The Meridian language](Reference-Dsl)
@@ -79,6 +81,7 @@
 
 - [How the wiki is published](Contributing-Documentation-site)
 - [Real-tool tests](Contributing-Real-tool-tests)
+- [Releasing Meridian](Contributing-Releasing)
 - [How Meridian is tested](Contributing-Testing)
 - [Writing a plugin](Contributing-Writing-a-plugin)
 
