@@ -1,9 +1,10 @@
 <!-- Generated from docs/index.md. Edit that file, not this page. -->
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/generated/meridian-hero.svg" alt="Meridian" width="100%"></p>
-
 # Meridian
 
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-core.svg" width="96" alt="Meridian logo">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/banner/meridian-banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/banner/meridian-banner-light.svg" alt="Meridian: one DSL for everything" width="100%">
+</picture>
 
 Meridian is one declarative language that compiles to Ansible, Puppet, Chef, DSC,
 cloud-init, Terraform, CloudFormation, Bicep, ARM templates, Pulumi, Docker Compose, Kubernetes and Helm, and then drives
