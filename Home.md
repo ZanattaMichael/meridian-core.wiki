@@ -81,6 +81,7 @@ plugins.
 | [Observability, logging & diagnostics](Plans-Observability) | Log schema, plan output, fact provenance, telemetry, audit |
 | [Release, versioning & compatibility](Plans-Release-and-versioning) | apiVersion, SDK compatibility, run-state migration, channels |
 | [Security & secrets handling](Plans-Security) | Threat model, `secret: true` guarantees, disclosure process |
+| [Language expansion](Plans-Language-expansion) (accepted, being built) | Expressions and functions, conditions, templating, configurations with inputs, endpoints and inventory, secrets, workflows |
 
 ## Contributing
 

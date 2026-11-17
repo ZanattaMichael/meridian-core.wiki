@@ -70,6 +70,7 @@
 - [Meridian — Testing & Integration Testing Plan](Plans-Testing-plan)
 - [Meridian — Documentation Plan](Plans-Documentation-plan)
 - [Governance & Contribution Model](Plans-Governance)
+- [Language expansion: expressions, data, reuse, endpoints, secrets, workflows and run state](Plans-Language-expansion)
 - [Migration & Adoption Path for Existing Configurations](Plans-Migration-and-adoption)
 - [Observability, Logging & Diagnostics](Plans-Observability)
 - [Release, Versioning & Compatibility Policy](Plans-Release-and-versioning)
