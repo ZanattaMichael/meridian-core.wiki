@@ -83,9 +83,13 @@ plugins.
 
 ## Contributing
 
-The merge bar for a target plugin, and the changes that need a second reviewer, are in
-[`CONTRIBUTING.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/CONTRIBUTING.md). Security reports go through
-[`SECURITY.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/SECURITY.md), not the issue tracker.
+| | |
+|---|---|
+| [`CONTRIBUTING.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/CONTRIBUTING.md) | from a fresh clone to a merged pull request: set up, the checks, review, and the changes that need a second reviewer |
+| [Writing a plugin](Contributing-Writing-a-plugin) | add a tool to Meridian, step by step, starting from a template that already works |
+| [Code of Conduct](https://github.com/ZanattaMichael/meridian-core/blob/main/CODE_OF_CONDUCT.md) | how we treat each other |
+
+Security reports go through [`SECURITY.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/SECURITY.md), not the issue tracker.
 
 These pages are published as a site and as the repository's wiki by a pipeline;
 [how the wiki is published](Contributing-Documentation-site) describes it and what a

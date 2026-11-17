@@ -61,6 +61,7 @@
 **Contributing**
 
 - [How the wiki is published](Contributing-Documentation-site)
+- [Writing a plugin](Contributing-Writing-a-plugin)
 
 **Planning documents**
 
