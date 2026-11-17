@@ -34,6 +34,7 @@
   - [Expressions and functions](Reference-Dsl-Expressions)
   - [How it fits together](Reference-Dsl-How-it-fits-together)
   - [The infrastructure as code flavour](Reference-Dsl-Infrastructure-as-code)
+  - [Interpolation, variables and named conditions](Reference-Dsl-Interpolation)
   - [notifies](Reference-Dsl-Notifies)
   - [Outputs and hand-offs: outputs and targetHost](Reference-Dsl-Outputs-and-hand-offs)
   - [References](Reference-Dsl-References)
