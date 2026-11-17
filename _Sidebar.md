@@ -16,6 +16,7 @@
 - [The capability model](Concepts-Capability-model)
 - [The two-stage architecture](Concepts-Two-stage-architecture)
 - [Compile rules](Concepts-Compile-rules)
+- [How a secret is held in memory](Concepts-Secrets-in-memory)
 
 **Reference**
 
@@ -40,6 +41,7 @@
   - [Outputs and hand-offs: outputs and targetHost](Reference-Dsl-Outputs-and-hand-offs)
   - [References](Reference-Dsl-References)
   - [Resources: id, type, state, params](Reference-Dsl-Resources)
+  - [Secrets](Reference-Dsl-Secrets)
 
 **Targets**
 

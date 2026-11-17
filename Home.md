@@ -50,6 +50,7 @@ byte. The reasons, the layout and the order of work are in
 | [The capability model](Concepts-Capability-model) | why a document either does what it says or does not compile |
 | [The two-stage architecture](Concepts-Two-stage-architecture) | Infrastructure, ResourceSet and the hand-off between them |
 | [Compile rules](Concepts-Compile-rules) | policies over layered configuration: what a layer may and may not override, checked before anything is compiled |
+| [How a secret is held in memory](Concepts-Secrets-in-memory) | locked, wiped memory, the hardened process, how a secret reaches a tool, and what is not promised |
 
 | Reference | |
 |---|---|

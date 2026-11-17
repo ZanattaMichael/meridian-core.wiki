@@ -49,6 +49,7 @@ flowchart TD
 | [Conditions](Reference-Dsl-Conditions) | `runtimeWhen` and `when` |
 | [Expressions and functions](Reference-Dsl-Expressions) | the language a `when` and an interpolation are written in: values, operators, every function, every error |
 | [Interpolation, variables and named conditions](Reference-Dsl-Interpolation) | an expression inside a value, `spec.variables`, `spec.conditions`, and what is decided in which order |
+| [Secrets](Reference-Dsl-Secrets) | `spec.secrets`: declaring a secret by where it comes from, reading it as `secret.<name>`, what an expression may do with one, and when it is fetched |
 | [References](Reference-Dsl-References) | `${...}`: syntax, how each target rewrites it, what can be read where |
 | [Outputs and hand-offs](Reference-Dsl-Outputs-and-hand-offs) | `outputs` and `targetHost`: the one tie between documents |
 | The four flavour pages above | how all of it is written for each segment |
@@ -251,6 +252,7 @@ every `-l` given. Rules:
 | `when` | no | a [condition](Reference-Dsl-Conditions#where-a-when-can-be-written) on the whole document. False, and the document is skipped |
 | `variables` | no | a mapping of named values, read as `var.<name>`. See [variables](Reference-Dsl-Interpolation#variables) |
 | `conditions` | no | a mapping of named conditions, read as `cond.<name>`. See [named conditions](Reference-Dsl-Interpolation#named-conditions) |
+| `secrets` | no | a list of secrets, each a name and where it comes from, read as `secret.<name>`. See [secrets](Reference-Dsl-Secrets) |
 | `resources` | yes | a list of at least one [resource](#resources) |
 | `outputs` | no | a list of [outputs](#outputs) |
 
@@ -265,6 +267,7 @@ every `-l` given. Rules:
 | `when` | no | a [condition](Reference-Dsl-Conditions#where-a-when-can-be-written) on the whole document. False, and the document is skipped |
 | `variables` | no | a mapping of named values, read as `var.<name>`. See [variables](Reference-Dsl-Interpolation#variables) |
 | `conditions` | no | a mapping of named conditions, read as `cond.<name>`. See [named conditions](Reference-Dsl-Interpolation#named-conditions) |
+| `secrets` | no | a list of secrets, each a name and where it comes from, read as `secret.<name>`. See [secrets](Reference-Dsl-Secrets) |
 | `targetHost` | yes, to compile | the machine. See [`targetHost`](#targethost) |
 | `resources` | yes | a list of at least one [resource](#resources) |
 
