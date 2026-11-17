@@ -17,27 +17,30 @@ compiled, with the reason. Each target's own page says how it does what it can.
   applies a resource.
 - **plan** asks the tool what an apply would change, without changing it.
 - **outputs** are values a later stage of a workflow can read.
+- **inputs** says the target hands its tool the values a document's
+  `spec.imports` brings from other documents, as the tool's own variables or
+  parameters.
 - **import** is what `meridian import` can read of the tool's existing
   configuration and turn into a document for the target. See
   [Importing existing configuration](Operations-Importing).
 
-| Target | Category | Resource types | notifies | runtimeWhen | plan | apply | outputs | import |
-|---|---|---|---|---|---|---|---|---|
-| [ansible](Targets-Ansible) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | Ansible playbooks and task files |
-| [arm](Targets-Arm) | infrastructure-as-code | `‹Namespace›/‹type›`, `deployment`, `parameter` | no | no | yes | yes | yes | no |
-| [bicep](Targets-Bicep) | infrastructure-as-code | `‹Namespace›/‹type›@‹api-version›`, `deployment` | no | no | yes | yes | yes | no |
-| [chef](Targets-Chef) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no |
-| [cloud-init](Targets-Cloud-init) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | synthetic | no | yes | yes | yes | no |
-| [cloudformation](Targets-Cloudformation) | infrastructure-as-code | `‹Vendor›::‹Service›::‹Type›`, `stack` | no | no | yes | yes | yes | no |
-| [docker](Targets-Docker) | containerization | `config`, `network`, `project`, `secret`, `service`, `volume` | native and synthetic | no | yes | yes | yes | Compose files |
-| [dsc](Targets-Dsc) | configuration-management | `‹Module›/‹Resource›`, `runner` | native | yes | yes | yes | no | PowerShell DSC configurations; DSC v3 configuration documents and DscPipelineRunner projects |
-| [helm](Targets-Helm) | container-orchestration | `‹apiVersion›/‹Kind›`, `chart`, `kustomization`, `release`, `values` | synthetic | no | yes | yes | yes | no |
-| [kubernetes](Targets-Kubernetes) | container-orchestration | `‹apiVersion›/‹Kind›`, `cluster` | synthetic | no | yes | yes | yes | Kubernetes manifests |
-| [opentofu](Targets-Opentofu) | infrastructure-as-code | `‹provider›_‹type›`, `backend`, `data.‹type›`, `encryption`, `ephemeral.‹type›`, `local`, `module`, `provider`, `variable` | synthetic | no | yes | yes | yes | OpenTofu configuration files; OpenTofu configuration files in the JSON syntax |
-| [openvox](Targets-Openvox) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | no | yes | yes | no | no |
-| [packer](Targets-Packer) | infrastructure-as-code | `data.‹type›`, `error-cleanup-provisioner.‹type›`, `local`, `plugin`, `post-processor.‹type›`, `provisioner.‹type›`, `source.‹builder›`, `variable` | no | no | yes | yes | yes | no |
-| [podman](Targets-Podman) | containerization | `build`, `container`, `image`, `kube`, `network`, `pod`, `volume` | native | no | yes | yes | yes | no |
-| [pulumi](Targets-Pulumi) | infrastructure-as-code | `‹package›:‹module›:‹Type›`, `config`, `invoke.‹function›`, `stack` | no | no | yes | yes | yes | no |
-| [puppet](Targets-Puppet) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | no | yes | yes | no | no |
-| [salt](Targets-Salt) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no |
-| [terraform](Targets-Terraform) | infrastructure-as-code | `‹provider›_‹type›`, `backend`, `data.‹type›`, `local`, `module`, `provider`, `variable` | synthetic | no | yes | yes | yes | Terraform configuration files; Terraform configuration files in the JSON syntax |
+| Target | Category | Resource types | notifies | runtimeWhen | plan | apply | outputs | inputs | import |
+|---|---|---|---|---|---|---|---|---|---|
+| [ansible](Targets-Ansible) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | Ansible playbooks and task files |
+| [arm](Targets-Arm) | infrastructure-as-code | `‹Namespace›/‹type›`, `deployment`, `parameter` | no | no | yes | yes | yes | yes | no |
+| [bicep](Targets-Bicep) | infrastructure-as-code | `‹Namespace›/‹type›@‹api-version›`, `deployment` | no | no | yes | yes | yes | no | no |
+| [chef](Targets-Chef) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | no |
+| [cloud-init](Targets-Cloud-init) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | synthetic | no | yes | yes | yes | no | no |
+| [cloudformation](Targets-Cloudformation) | infrastructure-as-code | `‹Vendor›::‹Service›::‹Type›`, `stack` | no | no | yes | yes | yes | no | no |
+| [docker](Targets-Docker) | containerization | `config`, `network`, `project`, `secret`, `service`, `volume` | native and synthetic | no | yes | yes | yes | no | Compose files |
+| [dsc](Targets-Dsc) | configuration-management | `‹Module›/‹Resource›`, `runner` | native | yes | yes | yes | no | no | PowerShell DSC configurations; DSC v3 configuration documents and DscPipelineRunner projects |
+| [helm](Targets-Helm) | container-orchestration | `‹apiVersion›/‹Kind›`, `chart`, `kustomization`, `release`, `values` | synthetic | no | yes | yes | yes | no | no |
+| [kubernetes](Targets-Kubernetes) | container-orchestration | `‹apiVersion›/‹Kind›`, `cluster` | synthetic | no | yes | yes | yes | no | Kubernetes manifests |
+| [opentofu](Targets-Opentofu) | infrastructure-as-code | `‹provider›_‹type›`, `backend`, `data.‹type›`, `encryption`, `ephemeral.‹type›`, `local`, `module`, `provider`, `variable` | synthetic | no | yes | yes | yes | yes | OpenTofu configuration files; OpenTofu configuration files in the JSON syntax |
+| [openvox](Targets-Openvox) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | no | yes | yes | no | no | no |
+| [packer](Targets-Packer) | infrastructure-as-code | `data.‹type›`, `error-cleanup-provisioner.‹type›`, `local`, `plugin`, `post-processor.‹type›`, `provisioner.‹type›`, `source.‹builder›`, `variable` | no | no | yes | yes | yes | yes | no |
+| [podman](Targets-Podman) | containerization | `build`, `container`, `image`, `kube`, `network`, `pod`, `volume` | native | no | yes | yes | yes | no | no |
+| [pulumi](Targets-Pulumi) | infrastructure-as-code | `‹package›:‹module›:‹Type›`, `config`, `invoke.‹function›`, `stack` | no | no | yes | yes | yes | yes | no |
+| [puppet](Targets-Puppet) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | no | yes | yes | no | no | no |
+| [salt](Targets-Salt) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | no |
+| [terraform](Targets-Terraform) | infrastructure-as-code | `‹provider›_‹type›`, `backend`, `data.‹type›`, `local`, `module`, `provider`, `variable` | synthetic | no | yes | yes | yes | yes | Terraform configuration files; Terraform configuration files in the JSON syntax |

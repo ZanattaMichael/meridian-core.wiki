@@ -16,6 +16,7 @@
 - [The capability model](Concepts-Capability-model)
 - [The two-stage architecture](Concepts-Two-stage-architecture)
 - [Compile rules](Concepts-Compile-rules)
+- [Running safely](Concepts-Run-safety)
 - [How a secret is held in memory](Concepts-Secrets-in-memory)
 
 **Reference**
@@ -27,6 +28,8 @@
 - [Compatibility](Reference-Compatibility)
 - [Compile rules reference](Reference-Compile-rules)
 - [Modules](Reference-Modules)
+- [Policy checks](Reference-Policy)
+- [State, runs and backends](Reference-State)
 - [The Meridian language](Reference-Dsl)
   - [Conditions: when and runtimeWhen](Reference-Dsl-Conditions)
   - [The configuration management flavour](Reference-Dsl-Configuration-management)
@@ -38,7 +41,7 @@
   - [The infrastructure as code flavour](Reference-Dsl-Infrastructure-as-code)
   - [Interpolation, variables and named conditions](Reference-Dsl-Interpolation)
   - [notifies](Reference-Dsl-Notifies)
-  - [Outputs and hand-offs: outputs and targetHost](Reference-Dsl-Outputs-and-hand-offs)
+  - [Outputs and hand-offs: outputs, targetHost and imports](Reference-Dsl-Outputs-and-hand-offs)
   - [References](Reference-Dsl-References)
   - [Resources: id, type, state, params](Reference-Dsl-Resources)
   - [Secrets](Reference-Dsl-Secrets)
@@ -91,6 +94,7 @@
 - [Modules and Versioning](Plans-Modules-and-versioning)
 - [Observability, Logging & Diagnostics](Plans-Observability)
 - [Release, Versioning & Compatibility Policy](Plans-Release-and-versioning)
+- [Run safety: state, locking, resume, rollback, drift, policy and imports](Plans-Run-safety)
 - [Security & Secrets Handling Model](Plans-Security)
 
 **Branding**
