@@ -20,12 +20,23 @@
 - [Running safely](Concepts-Run-safety)
 - [How a secret is held in memory](Concepts-Secrets-in-memory)
 
+**Editor and authoring tools**
+
+- [Tools for writing Meridian documents](Tooling)
+- [The language server](Tooling-Language-server)
+- [Visual Studio Code](Tooling-Vscode)
+- [Other editors](Tooling-Other-editors)
+- [The formatter](Tooling-Formatter)
+- [The linter](Tooling-Linter)
+- [The JSON Schema](Tooling-Json-schema)
+
 **Reference**
 
 - [The meridian command](Reference-Cli)
 - [The configuration management resource types](Reference-Resource-types)
 - [Capability matrix](Reference-Capability-matrix)
 - [Conformance matrix](Reference-Conformance-matrix)
+- [Lint rules](Reference-Lint)
 - [Compatibility](Reference-Compatibility)
 - [Compile rules reference](Reference-Compile-rules)
 - [Modules](Reference-Modules)

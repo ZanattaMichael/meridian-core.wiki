@@ -58,9 +58,20 @@ byte. The reasons, the layout and the order of work are in
 | [Compile rules](Concepts-Compile-rules) | policies over layered configuration: what a layer may and may not override, checked before anything is compiled |
 | [How a secret is held in memory](Concepts-Secrets-in-memory) | locked, wiped memory, the hardened process, how a secret reaches a tool, and what is not promised |
 
+| Editor and authoring tools | |
+|---|---|
+| [Overview](Tooling) | what the tools are, and why they never disagree with the compiler |
+| [The language server](Tooling-Language-server) | completion, hover documentation, errors as you type, navigation |
+| [Visual Studio Code](Tooling-Vscode) | the extension: install, settings, commands |
+| [Other editors](Tooling-Other-editors) | Neovim, Helix, Emacs, and pre-commit |
+| [The formatter](Tooling-Formatter) | `meridian fmt`: one layout, and the guarantee that it changes nothing else |
+| [The linter](Tooling-Linter) | `meridian lint`: every error in a project, plus probable mistakes |
+| [The JSON Schema](Tooling-Json-schema) | `meridian schema`: validation for editors that only know YAML |
+
 | Reference | |
 |---|---|
 | [The `meridian` command](Reference-Cli) | commands, options, exit status |
+| [Lint rules](Reference-Lint) | every rule of `meridian lint`, with an example and what to do |
 | [Plugin signatures](Reference-Plugin-signatures) | how `meridian` decides a plugin may be started, trusting a plugin from elsewhere, and signing your own |
 | [Policy checks](Reference-Policy) | asking a policy before a change is made: the options, the input a policy sees, Rego with Open Policy Agent, and how to write an engine |
 | [State, runs and backends](Reference-State) | what Meridian keeps about its runs, the events, and how to write a state backend |
