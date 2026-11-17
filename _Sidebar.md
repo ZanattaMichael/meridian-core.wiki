@@ -68,6 +68,10 @@
   - [helm](Targets-Helm)
   - [kubernetes](Targets-Kubernetes)
 
+**Operations**
+
+- [Importing existing configuration](Operations-Importing)
+
 **Contributing**
 
 - [How the wiki is published](Contributing-Documentation-site)
