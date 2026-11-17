@@ -65,6 +65,7 @@
 **Contributing**
 
 - [How the wiki is published](Contributing-Documentation-site)
+- [Real-tool tests](Contributing-Real-tool-tests)
 - [How Meridian is tested](Contributing-Testing)
 - [Writing a plugin](Contributing-Writing-a-plugin)
 

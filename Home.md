@@ -94,6 +94,7 @@ plugins.
 | [`CONTRIBUTING.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/CONTRIBUTING.md) | from a fresh clone to a merged pull request: set up, the checks, review, and the changes that need a second reviewer |
 | [Writing a plugin](Contributing-Writing-a-plugin) | add a tool to Meridian, step by step, starting from a template that already works |
 | [How Meridian is tested](Contributing-Testing) | unit tests and golden files, property tests, cross-target conformance, examples, coverage; and how to add to each |
+| [Real-tool tests](Contributing-Real-tool-tests) | what each target is tested against for real, what that proves and what it cannot, and the settings the Azure job needs |
 | [Code of Conduct](https://github.com/ZanattaMichael/meridian-core/blob/main/CODE_OF_CONDUCT.md) | how we treat each other |
 
 Security reports go through [`SECURITY.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/SECURITY.md), not the issue tracker.

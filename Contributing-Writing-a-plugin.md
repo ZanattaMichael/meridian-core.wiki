@@ -355,9 +355,11 @@ about what the tool says.
 
 **Real-tool tests** are welcome but not required for a first pull request. If
 you add one, gate it behind an environment variable and give it its own
-workflow file, as [`cloud-init.yml`](https://github.com/ZanattaMichael/meridian-core/blob/main/.github/workflows/cloud-init.yml)
-and [`podman.yml`](https://github.com/ZanattaMichael/meridian-core/blob/main/.github/workflows/podman.yml) do. A plugin that has
-only been tested against a stand-in must say so on its documentation page.
+workflow file, as [`terraform.yml`](https://github.com/ZanattaMichael/meridian-core/blob/main/.github/workflows/terraform.yml)
+and [`kubernetes.yml`](https://github.com/ZanattaMichael/meridian-core/blob/main/.github/workflows/kubernetes.yml) do.
+[Real-tool tests](Contributing-Real-tool-tests) gives the shape one should have and lists
+the existing ones. A plugin that has only been tested against a stand-in must
+say so on its documentation page.
 
 ## Step 7: documentation
 
