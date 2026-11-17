@@ -58,6 +58,7 @@ byte. The reasons, the layout and the order of work are in
 | The language by segment | how `type`, `state`, `params`, references and notifies are written for [configuration management](Reference-Dsl-Configuration-management), [infrastructure as code](Reference-Dsl-Infrastructure-as-code), [containerization](Reference-Dsl-Containerization) and [container orchestration](Reference-Dsl-Container-orchestration) |
 | [Configuration management resource types](Reference-Resource-types) | `package`, `file`, `service`, `user`, `group`, `exec`, and how each target differs |
 | [Capability matrix](Reference-Capability-matrix) | generated from the plugins |
+| [Compatibility](Reference-Compatibility) | which language versions a build reads, and which plugins it loads; generated from the code |
 
 | Targets | |
 |---|---|
@@ -80,6 +81,7 @@ plugins.
 | [Migration & adoption path](Plans-Migration-and-adoption) | Forward-compile scope decision, coexistence, pilot guidance |
 | [Observability, logging & diagnostics](Plans-Observability) | Log schema, plan output, fact provenance, telemetry, audit |
 | [Release, versioning & compatibility](Plans-Release-and-versioning) | apiVersion, SDK compatibility, run-state migration, channels |
+| [Modules and versioning](Plans-Modules-and-versioning) | Proposed: shareable modules (sources, lockfile, integrity), how `apiVersion` is enforced, protocol negotiation |
 | [Security & secrets handling](Plans-Security) | Threat model, `secret: true` guarantees, disclosure process |
 | [Language expansion](Plans-Language-expansion) (accepted, being built) | Expressions and functions, conditions, templating, configurations with inputs, endpoints and inventory, secrets, workflows |
 
