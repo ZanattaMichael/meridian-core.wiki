@@ -49,6 +49,7 @@ byte. The reasons, the layout and the order of work are in
 | [Dependencies and notifications](Concepts-Dependencies) | `dependsOn` and `notifies`, and what each tool makes of them |
 | [The capability model](Concepts-Capability-model) | why a document either does what it says or does not compile |
 | [The two-stage architecture](Concepts-Two-stage-architecture) | Infrastructure, ResourceSet and the hand-off between them |
+| [Compile rules](Concepts-Compile-rules) | policies over layered configuration: what a layer may and may not override, checked before anything is compiled |
 
 | Reference | |
 |---|---|
@@ -61,6 +62,7 @@ byte. The reasons, the layout and the order of work are in
 | [Capability matrix](Reference-Capability-matrix) | generated from the plugins |
 | [Conformance matrix](Reference-Conformance-matrix) | the same document on every configuration management target, cell by cell; generated from the plugins |
 | [Compatibility](Reference-Compatibility) | which language versions a build reads, and which plugins it loads; generated from the code |
+| [Compile rules](Reference-Compile-rules) | the rules file, every rule and every refusal, and `meridian rules check` |
 
 | Targets | |
 |---|---|

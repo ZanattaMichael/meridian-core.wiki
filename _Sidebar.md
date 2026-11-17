@@ -15,6 +15,7 @@
 - [Dependencies and notifications](Concepts-Dependencies)
 - [The capability model](Concepts-Capability-model)
 - [The two-stage architecture](Concepts-Two-stage-architecture)
+- [Compile rules](Concepts-Compile-rules)
 
 **Reference**
 
@@ -23,6 +24,7 @@
 - [Capability matrix](Reference-Capability-matrix)
 - [Conformance matrix](Reference-Conformance-matrix)
 - [Compatibility](Reference-Compatibility)
+- [Compile rules reference](Reference-Compile-rules)
 - [The Meridian language](Reference-Dsl)
   - [Conditions: when and runtimeWhen](Reference-Dsl-Conditions)
   - [The configuration management flavour](Reference-Dsl-Configuration-management)
