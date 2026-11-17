@@ -27,6 +27,7 @@
   - [The container orchestration flavour](Reference-Dsl-Container-orchestration)
   - [The containerization flavour](Reference-Dsl-Containerization)
   - [dependsOn](Reference-Dsl-Dependson)
+  - [Expressions and functions](Reference-Dsl-Expressions)
   - [How it fits together](Reference-Dsl-How-it-fits-together)
   - [The infrastructure as code flavour](Reference-Dsl-Infrastructure-as-code)
   - [notifies](Reference-Dsl-Notifies)
