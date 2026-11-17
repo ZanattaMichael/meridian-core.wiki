@@ -51,6 +51,7 @@
   - [The configuration management flavour](Reference-Dsl-Configuration-management)
   - [The container orchestration flavour](Reference-Dsl-Container-orchestration)
   - [The containerization flavour](Reference-Dsl-Containerization)
+  - [Credentials](Reference-Dsl-Credentials)
   - [dependsOn](Reference-Dsl-Dependson)
   - [Expressions and functions](Reference-Dsl-Expressions)
   - [How it fits together](Reference-Dsl-How-it-fits-together)

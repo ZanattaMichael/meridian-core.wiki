@@ -50,6 +50,7 @@ flowchart TD
 | [Expressions and functions](Reference-Dsl-Expressions) | the language a `when` and an interpolation are written in: values, operators, every function, every error |
 | [Interpolation, variables and named conditions](Reference-Dsl-Interpolation) | an expression inside a value, `spec.variables`, `spec.conditions`, and what is decided in which order |
 | [Secrets](Reference-Dsl-Secrets) | `spec.secrets`: declaring a secret by where it comes from, reading it as `secret.<name>`, what an expression may do with one, and when it is fetched |
+| [Credentials](Reference-Dsl-Credentials) | `spec.credentials`: an identity declared by name and type, its secret fields, and reaching a host as one with `targetHost.credential` |
 | [References](Reference-Dsl-References) | `${...}`: syntax, how each target rewrites it, what can be read where |
 | [Outputs and hand-offs](Reference-Dsl-Outputs-and-hand-offs) | `outputs`, `targetHost` and `imports`: the ties between documents |
 | The four flavour pages above | how all of it is written for each segment |
@@ -254,6 +255,7 @@ every `-l` given. Rules:
 | `variables` | no | a mapping of named values, read as `var.<name>`. See [variables](Reference-Dsl-Interpolation#variables) |
 | `conditions` | no | a mapping of named conditions, read as `cond.<name>`. See [named conditions](Reference-Dsl-Interpolation#named-conditions) |
 | `secrets` | no | a list of secrets, each a name and where it comes from, read as `secret.<name>`. See [secrets](Reference-Dsl-Secrets) |
+| `credentials` | no | a list of credentials, each a name, a type and the type's fields, used by name. See [credentials](Reference-Dsl-Credentials) |
 | `imports` | no | a list of [imports](#imports): values handed to this document from others |
 | `resources` | yes | a list of at least one [resource](#resources) |
 | `outputs` | no | a list of [outputs](#outputs) |
@@ -270,7 +272,8 @@ every `-l` given. Rules:
 | `variables` | no | a mapping of named values, read as `var.<name>`. See [variables](Reference-Dsl-Interpolation#variables) |
 | `conditions` | no | a mapping of named conditions, read as `cond.<name>`. See [named conditions](Reference-Dsl-Interpolation#named-conditions) |
 | `secrets` | no | a list of secrets, each a name and where it comes from, read as `secret.<name>`. See [secrets](Reference-Dsl-Secrets) |
-| `targetHost` | yes, to compile | the machine. See [`targetHost`](#targethost) |
+| `credentials` | no | a list of credentials, each a name, a type and the type's fields, used by name. See [credentials](Reference-Dsl-Credentials) |
+| `targetHost` | yes, to compile | the machine, and the credential it is reached as. See [`targetHost`](#targethost) |
 | `imports` | no | a list of [imports](#imports): values handed to this document from others |
 | `resources` | yes | a list of at least one [resource](#resources) |
 
@@ -343,6 +346,7 @@ targetHost:
 | `host` | required with `from: inline`: a host name or address, as the tool would be given it |
 | `ref` | required with `from: infrastructure`: the name of an Infrastructure document given to the same command |
 | `output` | required with `from: infrastructure`: the name of an output that document declares |
+| `credential` | optional, with either form: the name of a credential in `spec.credentials` the host is reached as, of type `ssh` or `usernamePassword`, for a target that takes one. Left out, the tool reaches the host as its own identity. See [Credentials](Reference-Dsl-Credentials#reaching-a-host-as-a-credential) |
 
 With `from: infrastructure`, the document and the output must exist, and
 `meridian validate` checks that. The value is only known once the Infrastructure
