@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/kubernetes.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-kubernetes.svg" alt="Meridian kubernetes plugin logo" width="72" align="right">
-
 # Target: `kubernetes`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-kubernetes.svg" width="72" alt="Meridian Kubernetes plugin logo">

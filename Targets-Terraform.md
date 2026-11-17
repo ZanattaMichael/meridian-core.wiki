@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/terraform.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-terraform.svg" alt="Meridian terraform plugin logo" width="72" align="right">
-
 # Target: `terraform`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-terraform.svg" width="72" alt="Meridian Terraform plugin logo">

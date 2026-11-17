@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/pulumi.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-pulumi.svg" alt="Meridian pulumi plugin logo" width="72" align="right">
-
 # Target: `pulumi`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-pulumi.svg" width="72" alt="Meridian Pulumi plugin logo">

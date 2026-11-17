@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/openvox.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-openvox.svg" alt="Meridian openvox plugin logo" width="72" align="right">
-
 # Target: `openvox`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-openvox.svg" width="72" alt="Meridian OpenVox plugin logo">

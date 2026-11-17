@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/dsc.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-dsc.svg" alt="Meridian dsc plugin logo" width="72" align="right">
-
 # Target: `dsc`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-dsc.svg" width="72" alt="Meridian DSC plugin logo">

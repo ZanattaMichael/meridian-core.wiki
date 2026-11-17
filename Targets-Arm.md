@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/arm.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-arm.svg" alt="Meridian arm plugin logo" width="72" align="right">
-
 # Target: `arm`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-arm.svg" width="72" alt="Meridian ARM plugin logo">

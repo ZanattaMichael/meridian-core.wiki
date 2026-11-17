@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/cloud-init.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-cloud-init.svg" alt="Meridian cloud-init plugin logo" width="72" align="right">
-
 # Target: `cloud-init`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-cloud-init.svg" width="72" alt="Meridian cloud-init plugin logo">

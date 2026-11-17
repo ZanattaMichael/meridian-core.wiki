@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/podman.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-podman.svg" alt="Meridian podman plugin logo" width="72" align="right">
-
 # Target: `podman`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-podman.svg" width="72" alt="Meridian Podman plugin logo">

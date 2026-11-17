@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/ansible.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-ansible.svg" alt="Meridian ansible plugin logo" width="72" align="right">
-
 # Target: `ansible`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-ansible.svg" width="72" alt="Meridian Ansible plugin logo">

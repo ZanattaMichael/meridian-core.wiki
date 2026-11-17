@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/helm.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-helm.svg" alt="Meridian helm plugin logo" width="72" align="right">
-
 # Target: `helm`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-helm.svg" width="72" alt="Meridian Helm plugin logo">

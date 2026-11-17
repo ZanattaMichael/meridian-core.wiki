@@ -1,6 +1,4 @@
 <!-- Generated from docs/targets/docker.md. Edit that file, not this page. -->
-<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-docker.svg" alt="Meridian docker plugin logo" width="72" align="right">
-
 # Target: `docker`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-docker.svg" width="72" alt="Meridian Docker plugin logo">
