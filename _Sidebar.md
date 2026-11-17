@@ -1,0 +1,79 @@
+<p align="center"><a href="Home"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-core.svg" alt="Meridian" width="72"></a></p>
+
+**[Meridian](Home)**
+
+**Quickstart**
+
+- [Install](Quickstart-Install)
+- [Your first ResourceSet](Quickstart-First-resourceset)
+- [A two-stage workflow](Quickstart-First-two-stage)
+
+**Concepts**
+
+- [Documents, resources and targets](Concepts-Ir-overview)
+- [Dependencies and notifications](Concepts-Dependencies)
+- [The capability model](Concepts-Capability-model)
+- [The two-stage architecture](Concepts-Two-stage-architecture)
+
+**Reference**
+
+- [The meridian command](Reference-Cli)
+- [The configuration management resource types](Reference-Resource-types)
+- [Capability matrix](Reference-Capability-matrix)
+- [The Meridian language](Reference-Dsl)
+  - [Conditions: when and runtimeWhen](Reference-Dsl-Conditions)
+  - [The configuration management flavour](Reference-Dsl-Configuration-management)
+  - [The container orchestration flavour](Reference-Dsl-Container-orchestration)
+  - [The containerization flavour](Reference-Dsl-Containerization)
+  - [dependsOn](Reference-Dsl-Dependson)
+  - [How it fits together](Reference-Dsl-How-it-fits-together)
+  - [The infrastructure as code flavour](Reference-Dsl-Infrastructure-as-code)
+  - [notifies](Reference-Dsl-Notifies)
+  - [Outputs and hand-offs: outputs and targetHost](Reference-Dsl-Outputs-and-hand-offs)
+  - [References](Reference-Dsl-References)
+  - [Resources: id, type, state, params](Reference-Dsl-Resources)
+
+**Targets**
+
+- Infrastructure as code
+  - [arm](Targets-Arm)
+  - [bicep](Targets-Bicep)
+  - [cloudformation](Targets-Cloudformation)
+  - [opentofu](Targets-Opentofu)
+  - [packer](Targets-Packer)
+  - [pulumi](Targets-Pulumi)
+  - [terraform](Targets-Terraform)
+- Configuration management
+  - [ansible](Targets-Ansible)
+  - [chef](Targets-Chef)
+  - [cloud-init](Targets-Cloud-init)
+  - [dsc](Targets-Dsc)
+  - [openvox](Targets-Openvox)
+  - [puppet](Targets-Puppet)
+  - [salt](Targets-Salt)
+- Containers
+  - [docker](Targets-Docker)
+  - [podman](Targets-Podman)
+- Orchestration
+  - [helm](Targets-Helm)
+  - [kubernetes](Targets-Kubernetes)
+
+**Contributing**
+
+- [How the wiki is published](Contributing-Documentation-site)
+
+**Planning documents**
+
+- [Planning documents](Plans)
+- [Meridian — Design Plan](Plans-Design-plan)
+- [Meridian — Testing & Integration Testing Plan](Plans-Testing-plan)
+- [Meridian — Documentation Plan](Plans-Documentation-plan)
+- [Governance & Contribution Model](Plans-Governance)
+- [Migration & Adoption Path for Existing Configurations](Plans-Migration-and-adoption)
+- [Observability, Logging & Diagnostics](Plans-Observability)
+- [Release, Versioning & Compatibility Policy](Plans-Release-and-versioning)
+- [Security & Secrets Handling Model](Plans-Security)
+
+**Branding**
+
+- [Meridian branding](Branding)

@@ -1,1 +1,98 @@
-Welcome to the meridian-core wiki!
+<!-- Generated from docs/index.md. Edit that file, not this page. -->
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/generated/meridian-hero.svg" alt="Meridian" width="100%"></p>
+
+# Meridian
+
+<img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-core.svg" width="96" alt="Meridian logo">
+
+Meridian is one declarative language that compiles to Ansible, Puppet, Chef, DSC,
+cloud-init, Terraform, CloudFormation, Bicep, ARM templates, Pulumi, Docker Compose, Kubernetes and Helm, and then drives
+the tool you chose to plan and apply it.
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/generated/meridian-plugin-map.svg" alt="One Meridian document goes through the core to a plugin for each tool, grouped by category" width="100%"></p>
+
+## Honest scope statement
+
+Meridian is a **transpiler and orchestrator**, not a replacement execution engine. It
+does not reimplement Ansible's SSH orchestration, Terraform's state graph, or Puppet's
+catalog model — it compiles a single declarative intent into the native artifact each of
+those tools already knows how to run.
+
+The consequence, stated up front rather than discovered later: these tools differ in
+execution model, state tracking, dependency expression, and idempotency guarantees.
+Meridian abstracts intent, not those differences. Where a feature has no clean mapping
+on a target, Meridian emits a documented workaround or fails at compile time. It never
+degrades silently. See [the capability model](Plans-Design-plan#8-the-notifies-property--capability-matrix).
+
+## Project status
+
+Early implementation. The core, the plugin protocol and the plugins are written in Rust.
+The first implementation was in Go; the core language was changed to Rust on 2026-11-17
+and the Go code was removed once the Rust core and plugins reproduced its output byte for
+byte. The reasons, the layout and the order of work are in
+[design plan §11](Plans-Design-plan#11-system-architecture-rust) and
+[§12.1](Plans-Design-plan#121-rust-migration-sequencing).
+
+## User documentation
+
+| Start here | |
+|---|---|
+| [Install](Quickstart-Install) | build Meridian, and what each target needs |
+| [Your first ResourceSet](Quickstart-First-resourceset) | one document, from validate to apply, and the same document on another tool |
+| [A two-stage workflow](Quickstart-First-two-stage) | one tool creates a machine, another configures it |
+
+| Concepts | |
+|---|---|
+| [Documents, resources and targets](Concepts-Ir-overview) | the two kinds of document, and the two families of resource types |
+| [Dependencies and notifications](Concepts-Dependencies) | `dependsOn` and `notifies`, and what each tool makes of them |
+| [The capability model](Concepts-Capability-model) | why a document either does what it says or does not compile |
+| [The two-stage architecture](Concepts-Two-stage-architecture) | Infrastructure, ResourceSet and the hand-off between them |
+
+| Reference | |
+|---|---|
+| [The `meridian` command](Reference-Cli) | commands, options, exit status |
+| [The Meridian language](Reference-Dsl) | every field of a document, what it must hold, and which check happens when |
+| [How it fits together](Reference-Dsl-How-it-fits-together) | a document's path from file to running tool, with diagrams and a worked example |
+| The language item by item | [resources](Reference-Dsl-Resources), [`dependsOn`](Reference-Dsl-Dependson), [`notifies`](Reference-Dsl-Notifies), [conditions](Reference-Dsl-Conditions), [references](Reference-Dsl-References), [outputs and hand-offs](Reference-Dsl-Outputs-and-hand-offs) |
+| The language by segment | how `type`, `state`, `params`, references and notifies are written for [configuration management](Reference-Dsl-Configuration-management), [infrastructure as code](Reference-Dsl-Infrastructure-as-code), [containerization](Reference-Dsl-Containerization) and [container orchestration](Reference-Dsl-Container-orchestration) |
+| [Configuration management resource types](Reference-Resource-types) | `package`, `file`, `service`, `user`, `group`, `exec`, and how each target differs |
+| [Capability matrix](Reference-Capability-matrix) | generated from the plugins |
+
+| Targets | |
+|---|---|
+| Configuration management | [ansible](Targets-Ansible), [puppet](Targets-Puppet), [openvox](Targets-Openvox), [chef](Targets-Chef), [dsc](Targets-Dsc), [salt](Targets-Salt), [cloud-init](Targets-Cloud-init) |
+| Infrastructure as code | [terraform](Targets-Terraform), [opentofu](Targets-Opentofu), [cloudformation](Targets-Cloudformation), [bicep](Targets-Bicep), [arm](Targets-Arm), [pulumi](Targets-Pulumi), [packer](Targets-Packer) |
+| Containers | [docker](Targets-Docker), [podman](Targets-Podman), [kubernetes](Targets-Kubernetes), [helm](Targets-Helm) (with Kustomize) |
+
+Every target page opens with what the target does and does not support. Every example the
+pages show is a file under [`examples/`](https://github.com/ZanattaMichael/meridian-core/tree/main/examples) that a test compiles with the real
+plugins.
+
+## Planning documents
+
+| Document | What it settles |
+|---|---|
+| [Design plan](Plans-Design-plan) | IR schema, pipeline stages, plugin SDK, architecture, build milestones |
+| [Testing plan](Plans-Testing-plan) | The five test tiers, the shared fixture library, CI wiring |
+| [Documentation plan](Plans-Documentation-plan) | Doc set structure, audiences, generated capability matrix |
+| [Governance & contribution model](Plans-Governance) | Plugin tiers, ownership, capability disputes, triage |
+| [Migration & adoption path](Plans-Migration-and-adoption) | Forward-compile scope decision, coexistence, pilot guidance |
+| [Observability, logging & diagnostics](Plans-Observability) | Log schema, plan output, fact provenance, telemetry, audit |
+| [Release, versioning & compatibility](Plans-Release-and-versioning) | apiVersion, SDK compatibility, run-state migration, channels |
+| [Security & secrets handling](Plans-Security) | Threat model, `secret: true` guarantees, disclosure process |
+
+## Contributing
+
+The merge bar for a target plugin, and the changes that need a second reviewer, are in
+[`CONTRIBUTING.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/CONTRIBUTING.md). Security reports go through
+[`SECURITY.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/SECURITY.md), not the issue tracker.
+
+These pages are published as a site and as the repository's wiki by a pipeline;
+[how the wiki is published](Contributing-Documentation-site) describes it and what a
+new page needs.
+
+## Reading order
+
+New to the project: start with the design plan's problem statement and guiding
+principles (§1–§2), then the IR schema overview (§4). Everything else is downstream of
+those.

@@ -1,0 +1,101 @@
+<!-- Generated from docs/concepts/dependencies.md. Edit that file, not this page. -->
+# Dependencies and notifications
+
+A resource can relate to another in two ways. They look similar and mean
+different things, so they are different fields.
+
+## `dependsOn`: order
+
+```yaml
+- id: nginx_conf
+  type: file
+  params: {path: /etc/nginx/nginx.conf, content: "..."}
+  dependsOn:
+    - resource: nginx_pkg
+```
+
+"Do not touch this until that is done." It is about order and nothing else.
+
+Meridian builds a graph from every `dependsOn` in a document, refuses a cycle
+with the resources named, and hands each plugin the resources in an order that
+satisfies every edge. What the plugin does next depends on how its tool thinks
+about order:
+
+| Tool orders by | Targets | What `dependsOn` becomes |
+|---|---|---|
+| position in the file | `ansible`, `chef` | nothing written; the resources are emitted in order |
+| declared relationships | `puppet`, `openvox`, `salt`, `dsc`, `terraform`, `opentofu`, `cloudformation`, `bicep`, `arm`, `pulumi`, `podman` | the tool's own keyword (`require`, `dependsOn`, `depends_on`, `DependsOn`, systemd's `Requires=` and `After=`). Salt also runs states in file order, so its states are written in order as well |
+| its own rules | `docker` | `depends_on` between services, waiting for the other to be healthy when it declares a healthcheck; everything else Compose already creates first |
+| the stages of a build | `packer` | the order of the provisioners, and post-processors chained into a sequence; a dependency against the fixed shape of a build is refused |
+| nothing | `kubernetes` | the order of the manifests, with a warning that `kubectl` does not wait |
+| the kind of each object | `helm` | nothing written where Helm's own install order already agrees; refused where it does not ([helm](Targets-Helm#ordering)) |
+| the stages of a first boot | `cloud-init` | nothing written; each resource is placed at the step cloud-init handles it, a file that has to wait is deferred, and a dependency that points backwards through those steps is refused |
+
+Where a reference already implies the order, as `${web_vm.id}` does in
+Terraform or `Volume: ${data}:/srv` does in a Podman unit, the plugin does not
+write it a second time. An ARM template is the exception: Resource Manager
+infers no order from a resource id, so the `arm` target writes a `dependsOn`
+for every reference as well.
+
+## `notifies`: reaction
+
+```yaml
+- id: nginx_conf
+  type: file
+  params: {path: /etc/nginx/nginx.conf, content: "..."}
+  notifies:
+    - resource: nginx_svc
+      action: restart
+```
+
+"When this really changes, do that to the other." It is conditional: on a run
+where the file is already right, nothing is restarted. It is not an order:
+Meridian leaves it out of the sort, so if the notifier must also come first, say
+so with `dependsOn`.
+
+This is where tools differ most, and where Meridian is strict.
+
+**Native** means the tool has its own mechanism. Ansible's handlers, Puppet's
+and OpenVox's `notify`, Chef's `notifies`, Salt's `watch` and `onchanges` requisites,
+DscPipelineRunner's `notify`, Compose's `depends_on` with `restart: true`, and
+systemd's `PartOf=` for Podman units
+([podman](Targets-Podman#notifications)) are native.
+
+**Synthetic** means the tool has no such mechanism, and Meridian builds the
+reaction from something the tool does have. It is real, and it is visible in the
+tool's own output, so each one is documented where it happens:
+
+- Kubernetes: a checksum of the notifier in an annotation on the workload's pod
+  template. The checksum changes, the template changes, the pods roll.
+  ([kubernetes](Targets-Kubernetes#notifications))
+- Helm: the same checksum, written as a template expression so Helm computes it
+  each time it renders the chart. ([helm](Targets-Helm#notifications))
+- Docker: a checksum of a config, secret, network or volume in a label on the
+  service. ([docker](Targets-Docker#notifications))
+- Terraform: `replace_triggered_by` on the notified resource, which replaces it.
+  ([terraform](Targets-Terraform#notifications))
+- OpenTofu: the same `replace_triggered_by`.
+  ([opentofu](Targets-Opentofu#notifications))
+- cloud-init: the notified action as a command that runs once, after every
+  other command of the first boot. A first boot changes everything, so the
+  reaction is unconditional. ([cloud-init](Targets-Cloud-init#notifications))
+
+A synthetic notify always comes with a compile warning that says what it will
+look like.
+
+**The action matters.** A notify names an action, and a target accepts only the
+actions its tool can really perform on that kind of resource. Puppet can restart
+a service on refresh but cannot reload it, so `action: reload` is refused on
+Puppet with the reason, not turned into a restart. Salt restarts and reloads a
+service through the state that keeps it running, so either action aimed at a
+service whose state is `stopped` is refused. Kubernetes and Helm can roll pods and
+nothing else, so only `restart` aimed at a Deployment, StatefulSet or DaemonSet
+is accepted. systemd can propagate a restart between Podman units and nothing
+else, so only `restart` is accepted there. CloudFormation, Bicep, ARM templates and Pulumi have no way to react to a change at all,
+and refuse every notify ([pulumi](Targets-Pulumi#notifications) says what
+to write instead). So does Packer: a build runs each step once, on a
+machine it then discards.
+
+The [capability matrix](Reference-Capability-matrix) has the summary. The
+rule behind it: Meridian either does what the document says or refuses to
+compile it. See [the capability model](Concepts-Capability-model).
