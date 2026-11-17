@@ -29,6 +29,7 @@
 - [The formatter](Tooling-Formatter)
 - [The linter](Tooling-Linter)
 - [The JSON Schema](Tooling-Json-schema)
+- [Tool schemas: completion for a tool's own types](Tooling-Schema-sync)
 
 **Reference**
 
