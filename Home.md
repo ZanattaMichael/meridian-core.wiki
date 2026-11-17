@@ -76,6 +76,8 @@ byte. The reasons, the layout and the order of work are in
 | [Plugin signatures](Reference-Plugin-signatures) | how `meridian` decides a plugin may be started, trusting a plugin from elsewhere, and signing your own |
 | [Policy checks](Reference-Policy) | asking a policy before a change is made: the options, the input a policy sees, Rego with Open Policy Agent, and how to write an engine |
 | [State, runs and backends](Reference-State) | what Meridian keeps about its runs, the events, and how to write a state backend |
+| [Reports and sinks](Reference-Reporting) | report files in JSON, JUnit, Markdown and HTML, sending a run's events elsewhere as they happen, and how to write a sink |
+| [The report server](Reference-Report-server) | an optional server that collects the runs of every project and shows them; running it, securing it, its HTTP interface |
 | [The Meridian language](Reference-Dsl) | every field of a document, what it must hold, and which check happens when |
 | [How it fits together](Reference-Dsl-How-it-fits-together) | a document's path from file to running tool, with diagrams and a worked example |
 | The language item by item | [resources](Reference-Dsl-Resources), [`dependsOn`](Reference-Dsl-Dependson), [`notifies`](Reference-Dsl-Notifies), [conditions](Reference-Dsl-Conditions), [references](Reference-Dsl-References), [outputs and hand-offs](Reference-Dsl-Outputs-and-hand-offs) |
@@ -111,6 +113,7 @@ plugins.
 | [Modules and versioning](Plans-Modules-and-versioning) | Proposed, built: shareable modules (sources, lockfile, integrity), how `apiVersion` is enforced, protocol negotiation |
 | [Security & secrets handling](Plans-Security) | Threat model, `secret: true` guarantees, disclosure process |
 | [Run safety](Plans-Run-safety) | State and locking, resume, rollback, drift, policy checks, values handed between stages |
+| [Reporting](Plans-Reporting) | Streaming, report files, sinks, and the report server |
 | [Language expansion](Plans-Language-expansion) (accepted, being built) | Expressions and functions, conditions, templating, configurations with inputs, endpoints and inventory, secrets, workflows |
 
 ## Contributing

@@ -43,6 +43,8 @@
 - [Modules](Reference-Modules)
 - [Plugin signatures](Reference-Plugin-signatures)
 - [Policy checks](Reference-Policy)
+- [The report server](Reference-Report-server)
+- [Reports and sinks](Reference-Reporting)
 - [State, runs and backends](Reference-State)
 - [The Meridian language](Reference-Dsl)
   - [Conditions: when and runtimeWhen](Reference-Dsl-Conditions)
@@ -109,6 +111,7 @@
 - [Modules and Versioning](Plans-Modules-and-versioning)
 - [Observability, Logging & Diagnostics](Plans-Observability)
 - [Release, Versioning & Compatibility Policy](Plans-Release-and-versioning)
+- [Reporting: what a run tells people and other systems](Plans-Reporting)
 - [Run safety: state, locking, resume, rollback, drift, policy and imports](Plans-Run-safety)
 - [Security & Secrets Handling Model](Plans-Security)
 
