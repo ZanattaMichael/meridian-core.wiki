@@ -111,3 +111,7 @@ configuration management targets configure a machine and report nothing.
 
 More on why the two kinds are kept apart:
 [the two-stage architecture](Concepts-Two-stage-architecture).
+
+Where next: [worked workflows](Quickstart-Workflows) has six larger workflows, with
+several machines, several tools per machine, labels, and conditions decided
+from data.

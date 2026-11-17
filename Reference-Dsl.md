@@ -649,6 +649,8 @@ Every step from file to running tool is in
 [how it fits together](Reference-Dsl-How-it-fits-together). A worked example is
 [a two-stage workflow](Quickstart-First-two-stage),
 and [`examples/workflow/`](https://github.com/ZanattaMichael/meridian-core/tree/main/examples/workflow) holds its files.
+[Worked workflows](Quickstart-Workflows) walks through six larger ones
+that between them use every target.
 
 ## Which check happens when
 

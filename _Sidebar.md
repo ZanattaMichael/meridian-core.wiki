@@ -7,6 +7,7 @@
 - [Install](Quickstart-Install)
 - [Your first ResourceSet](Quickstart-First-resourceset)
 - [A two-stage workflow](Quickstart-First-two-stage)
+- [Worked workflows](Quickstart-Workflows)
 
 **Concepts**
 
@@ -20,6 +21,7 @@
 - [The meridian command](Reference-Cli)
 - [The configuration management resource types](Reference-Resource-types)
 - [Capability matrix](Reference-Capability-matrix)
+- [Conformance matrix](Reference-Conformance-matrix)
 - [Compatibility](Reference-Compatibility)
 - [The Meridian language](Reference-Dsl)
   - [Conditions: when and runtimeWhen](Reference-Dsl-Conditions)
@@ -63,6 +65,7 @@
 **Contributing**
 
 - [How the wiki is published](Contributing-Documentation-site)
+- [How Meridian is tested](Contributing-Testing)
 - [Writing a plugin](Contributing-Writing-a-plugin)
 
 **Planning documents**

@@ -41,6 +41,7 @@ byte. The reasons, the layout and the order of work are in
 | [Install](Quickstart-Install) | build Meridian, and what each target needs |
 | [Your first ResourceSet](Quickstart-First-resourceset) | one document, from validate to apply, and the same document on another tool |
 | [A two-stage workflow](Quickstart-First-two-stage) | one tool creates a machine, another configures it |
+| [Worked workflows](Quickstart-Workflows) | six workflows across every target: three tiers on four tools, a cluster platform, a golden image, Windows on Azure, an edge site, and one file for every environment |
 
 | Concepts | |
 |---|---|
@@ -58,6 +59,7 @@ byte. The reasons, the layout and the order of work are in
 | The language by segment | how `type`, `state`, `params`, references and notifies are written for [configuration management](Reference-Dsl-Configuration-management), [infrastructure as code](Reference-Dsl-Infrastructure-as-code), [containerization](Reference-Dsl-Containerization) and [container orchestration](Reference-Dsl-Container-orchestration) |
 | [Configuration management resource types](Reference-Resource-types) | `package`, `file`, `service`, `user`, `group`, `exec`, and how each target differs |
 | [Capability matrix](Reference-Capability-matrix) | generated from the plugins |
+| [Conformance matrix](Reference-Conformance-matrix) | the same document on every configuration management target, cell by cell; generated from the plugins |
 | [Compatibility](Reference-Compatibility) | which language versions a build reads, and which plugins it loads; generated from the code |
 
 | Targets | |
@@ -91,6 +93,7 @@ plugins.
 |---|---|
 | [`CONTRIBUTING.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/CONTRIBUTING.md) | from a fresh clone to a merged pull request: set up, the checks, review, and the changes that need a second reviewer |
 | [Writing a plugin](Contributing-Writing-a-plugin) | add a tool to Meridian, step by step, starting from a template that already works |
+| [How Meridian is tested](Contributing-Testing) | unit tests and golden files, property tests, cross-target conformance, examples, coverage; and how to add to each |
 | [Code of Conduct](https://github.com/ZanattaMichael/meridian-core/blob/main/CODE_OF_CONDUCT.md) | how we treat each other |
 
 Security reports go through [`SECURITY.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/SECURITY.md), not the issue tracker.

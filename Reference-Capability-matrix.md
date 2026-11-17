@@ -26,7 +26,7 @@ compiled, with the reason. Each target's own page says how it does what it can.
 | [chef](Targets-Chef) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no |
 | [cloud-init](Targets-Cloud-init) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | synthetic | no | yes | yes | yes |
 | [cloudformation](Targets-Cloudformation) | infrastructure-as-code | `‹Vendor›::‹Service›::‹Type›`, `stack` | no | no | yes | yes | yes |
-| [docker](Targets-Docker) | containerization | `service`, `network`, `volume`, `config`, `secret`, `project` | native and synthetic | no | yes | yes | yes |
+| [docker](Targets-Docker) | containerization | `config`, `network`, `project`, `secret`, `service`, `volume` | native and synthetic | no | yes | yes | yes |
 | [dsc](Targets-Dsc) | configuration-management | `‹Module›/‹Resource›`, `runner` | native | yes | yes | yes | no |
 | [helm](Targets-Helm) | container-orchestration | `‹apiVersion›/‹Kind›`, `chart`, `kustomization`, `release`, `values` | synthetic | no | yes | yes | yes |
 | [kubernetes](Targets-Kubernetes) | container-orchestration | `‹apiVersion›/‹Kind›`, `cluster` | synthetic | no | yes | yes | yes |
