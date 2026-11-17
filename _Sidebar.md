@@ -99,6 +99,30 @@
 - [How Meridian is tested](Contributing-Testing)
 - [Writing a plugin](Contributing-Writing-a-plugin)
 
+**Decisions**
+
+- [Decision records](Decisions)
+- [A notify's on accepts only changed](Decisions-0001-notify-on-accepts-only-changed)
+- [metadata.labels select documents and are not passed to plugins](Decisions-0002-labels-select-documents-only)
+- [With no data given, editors treat every when as true](Decisions-0003-editors-treat-every-when-as-true)
+- [A value placed by interpolation is always literal text](Decisions-0004-placed-values-are-literal)
+- [Packer sits under infrastructure as code](Decisions-0005-packer-is-infrastructure-as-code)
+- [cloud-init sits under configuration management](Decisions-0006-cloud-init-is-configuration-management)
+- [Containerization accepts both document kinds](Decisions-0007-containerization-accepts-both-kinds)
+- [compile, plan and apply do not run compile rules](Decisions-0008-compile-rules-are-a-separate-command)
+- [no-override allows restating a value and final does not](Decisions-0009-no-override-allows-restating)
+- [Group and layer paths are case-sensitive](Decisions-0010-group-paths-are-case-sensitive)
+- [There is no central module index](Decisions-0011-no-central-module-index)
+- [One version of each module per project](Decisions-0012-one-version-of-a-module-per-project)
+- [Registry logins are read only from Docker's auths](Decisions-0013-registry-logins-from-docker-auths-only)
+- [The lock file does not record who signed a module](Decisions-0014-lock-file-does-not-record-the-signer)
+- [Plugin signatures default to require in a release and off from source](Decisions-0015-plugin-signatures-require-in-a-release)
+- [The Windows named pipe can be opened for reading by any local account](Decisions-0016-windows-pipe-readable-by-local-accounts)
+- [cloud-init's apply does not touch a machine](Decisions-0017-cloud-init-apply-touches-no-machine)
+- [Helm's plan does not detect live drift](Decisions-0018-helm-plan-does-not-detect-live-drift)
+- [Podman output is Quadlet units only](Decisions-0019-podman-output-is-quadlet-units-only)
+- [Terraform import renames colliding names](Decisions-0020-terraform-import-renames-colliding-names)
+
 **Planning documents**
 
 - [Planning documents](Plans)

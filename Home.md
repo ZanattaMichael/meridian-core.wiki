@@ -110,11 +110,12 @@ plugins.
 | [Migration & adoption path](Plans-Migration-and-adoption) | Forward-compile scope decision, coexistence, pilot guidance |
 | [Observability, logging & diagnostics](Plans-Observability) | Log schema, plan output, fact provenance, telemetry, audit |
 | [Release, versioning & compatibility](Plans-Release-and-versioning) | apiVersion, SDK compatibility, run-state migration, channels |
-| [Modules and versioning](Plans-Modules-and-versioning) | Proposed, built: shareable modules (sources, lockfile, integrity), how `apiVersion` is enforced, protocol negotiation |
+| [Modules and versioning](Plans-Modules-and-versioning) | Built, awaiting the owner's review: shareable modules (sources, lockfile, integrity), how `apiVersion` is enforced, protocol negotiation |
 | [Security & secrets handling](Plans-Security) | Threat model, `secret: true` guarantees, disclosure process |
-| [Run safety](Plans-Run-safety) | State and locking, resume, rollback, drift, policy checks, values handed between stages |
-| [Reporting](Plans-Reporting) | Streaming, report files, sinks, and the report server |
-| [Language expansion](Plans-Language-expansion) (accepted, being built) | Expressions and functions, conditions, templating, configurations with inputs, endpoints and inventory, secrets, workflows |
+| [Run safety](Plans-Run-safety) | Built: state and locking, resume, rollback, drift, policy checks, values handed between stages |
+| [Reporting](Plans-Reporting) | Built: streaming, report files, sinks, and the report server |
+| [Language expansion](Plans-Language-expansion) (accepted; phases 1, 2 and most of 6a built) | Expressions and functions, conditions, templating, configurations with inputs, endpoints and inventory, secrets, workflows |
+| [Decision records](Decisions) | Design choices made while building, one record each, with whether the owner has accepted them |
 
 ## Contributing
 
