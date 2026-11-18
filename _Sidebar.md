@@ -42,6 +42,7 @@
 - [Lint rules](Reference-Lint)
 - [Compatibility](Reference-Compatibility)
 - [Compile rules reference](Reference-Compile-rules)
+- [Error kinds and codes](Reference-Errors)
 - [Modules](Reference-Modules)
 - [Plugin settings](Reference-Plugin-settings)
 - [Plugin signatures](Reference-Plugin-signatures)
@@ -131,6 +132,7 @@
 - [Project settings are keyed by the plugin's short names, and the environment wins](Decisions-0023-project-settings-named-by-the-plugin-and-the-environment-wins)
 - [Shared param kinds are checked once, strictly, for all six configuration management targets](Decisions-0024-shared-param-kinds-are-checked-once-strictly)
 - [A stop is asked of the plugin, and an interrupted run is not rolled back](Decisions-0025-a-stop-is-asked-of-the-plugin-and-an-interrupted-run-is-not-rolled-back)
+- [An error's kind is a fixed code that is never reused](Decisions-0026-error-codes-are-fixed-words-and-never-reused)
 - [A key reaches a host through an agent Meridian starts](Decisions-0028-a-key-reaches-a-host-through-an-agent-meridian-starts)
 
 **Planning documents**

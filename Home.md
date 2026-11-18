@@ -115,6 +115,7 @@ and checked against the file in every build, so none can fall behind the script 
 | [Conformance matrix](Reference-Conformance-matrix) | the same document on every configuration management target, cell by cell; generated from the plugins |
 | [Compatibility](Reference-Compatibility) | which language versions a build reads, and which plugins it loads; generated from the code |
 | [Compile rules](Reference-Compile-rules) | the rules file, every rule and every refusal, and `meridian rules check` |
+| [Error kinds and codes](Reference-Errors) | every kind of error the crates produce, with its fixed code: expressions, stages of a run, modules, compile rules, layered data, keys and signatures |
 
 | Targets | |
 |---|---|
