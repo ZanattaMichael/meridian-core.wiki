@@ -1,4 +1,6 @@
 <!-- Generated from docs/concepts/ir-overview.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/concepts/ir-overview.html">Read this page on the documentation site</a></p>
+
 # Documents, resources and targets
 
 Everything you write for Meridian is a **document**: one YAML (or JSON) object
@@ -22,6 +24,9 @@ spec:
 | `ResourceSet` | how a machine that already exists is configured | `targetHost`: the machine |
 
 They are separate on purpose. See [the two-stage architecture](Concepts-Two-stage-architecture).
+Each plugin declares a category, and the category decides which kind it takes:
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/graphics/meridian-plugin-categories.svg" alt="Infrastructure documents go to infrastructure as code, containers and orchestration; ResourceSets go to configuration management; docker takes both" width="100%"></p>
 
 This page is the overview. Every field, with its rules, is in
 [the language reference](Reference-Dsl), and each segment's way of

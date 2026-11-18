@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0017-cloud-init-apply-touches-no-machine.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0017-cloud-init-apply-touches-no-machine.html">Read this page on the documentation site</a></p>
+
 # cloud-init's `apply` does not touch a machine
 
 | | |

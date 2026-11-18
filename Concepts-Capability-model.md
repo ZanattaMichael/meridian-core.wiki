@@ -1,4 +1,6 @@
 <!-- Generated from docs/concepts/capability-model.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/concepts/capability-model.html">Read this page on the documentation site</a></p>
+
 # The capability model
 
 The tools Meridian drives are not the same tool with different syntax. They

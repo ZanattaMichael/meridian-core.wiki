@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/cli.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/cli.html">Read this page on the documentation site</a></p>
+
 # The `meridian` command
 
 ```

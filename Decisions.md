@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/README.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/index.html">Read this page on the documentation site</a></p>
+
 # Decision records
 
 Most of Meridian was built quickly by parallel pieces of work, and each made

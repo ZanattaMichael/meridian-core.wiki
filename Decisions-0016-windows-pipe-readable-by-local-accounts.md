@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0016-windows-pipe-readable-by-local-accounts.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0016-windows-pipe-readable-by-local-accounts.html">Read this page on the documentation site</a></p>
+
 # The Windows named pipe can be opened for reading by any local account
 
 | | |

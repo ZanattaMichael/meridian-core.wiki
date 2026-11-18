@@ -1,4 +1,6 @@
 <!-- Generated from docs/quickstart/windows.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/quickstart/windows.html">Read this page on the documentation site</a></p>
+
 # Meridian on Windows
 
 Meridian runs on Windows as it does on Linux and macOS: the same command, the

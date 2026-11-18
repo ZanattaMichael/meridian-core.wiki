@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/lint.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/lint.html">Read this page on the documentation site</a></p>
+
 # Lint rules
 
 The rules of [`meridian lint`](Tooling-Linter), which the

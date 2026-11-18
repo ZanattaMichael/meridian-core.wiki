@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/governance.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/governance.html">Read this page on the documentation site</a></p>
+
 # Governance & Contribution Model
 
 > Status: **accepted**. Resolves issue #4.

@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/credentials.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/credentials.html">Read this page on the documentation site</a></p>
+
 # Credentials
 
 A [secret](Reference-Dsl-Secrets) is one hidden value. A **credential** is an identity: a

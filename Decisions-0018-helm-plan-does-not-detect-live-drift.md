@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0018-helm-plan-does-not-detect-live-drift.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0018-helm-plan-does-not-detect-live-drift.html">Read this page on the documentation site</a></p>
+
 # Helm's plan does not detect live drift
 
 | | |

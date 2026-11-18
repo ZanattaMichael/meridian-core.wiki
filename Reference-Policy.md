@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/policy.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/policy.html">Read this page on the documentation site</a></p>
+
 # Policy checks
 
 A policy answers one question before a change is made: may it be? `meridian

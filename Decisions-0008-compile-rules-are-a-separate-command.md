@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0008-compile-rules-are-a-separate-command.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0008-compile-rules-are-a-separate-command.html">Read this page on the documentation site</a></p>
+
 # `compile`, `plan` and `apply` do not run compile rules
 
 | | |

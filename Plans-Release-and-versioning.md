@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/release-and-versioning.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/release-and-versioning.html">Read this page on the documentation site</a></p>
+
 # Release, Versioning & Compatibility Policy
 
 > Status: **accepted**. Resolves issue #7.

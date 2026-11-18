@@ -1,4 +1,6 @@
 <!-- Generated from docs/targets/packer.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/targets/packer.html">Read this page on the documentation site</a></p>
+
 # Target: `packer`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-packer.svg" width="72" alt="Meridian Packer plugin logo">

@@ -1,4 +1,6 @@
 <!-- Generated from docs/contributing/releasing.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/contributing/releasing.html">Read this page on the documentation site</a></p>
+
 # Releasing Meridian
 
 This is the maintainer's guide to a release: what the pipeline builds, what

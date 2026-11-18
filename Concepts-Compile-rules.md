@@ -1,4 +1,6 @@
 <!-- Generated from docs/concepts/compile-rules.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/concepts/compile-rules.html">Read this page on the documentation site</a></p>
+
 # Compile rules
 
 A hierarchy says **how** layers of configuration merge. Compile rules say what

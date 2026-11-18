@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/migration-and-adoption.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/migration-and-adoption.html">Read this page on the documentation site</a></p>
+
 # Migration & Adoption Path for Existing Configurations
 
 > Status: **accepted**. Resolves issue #5.

@@ -1,4 +1,6 @@
 <!-- Generated from docs/operations/importing.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/operations/importing.html">Read this page on the documentation site</a></p>
+
 # Importing existing configuration
 
 `meridian import` reads configuration you already have, written for one of the tools

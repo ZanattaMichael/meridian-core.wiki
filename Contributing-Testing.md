@@ -1,4 +1,6 @@
 <!-- Generated from docs/contributing/testing.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/contributing/testing.html">Read this page on the documentation site</a></p>
+
 # How Meridian is tested
 
 This page says what tests exist today, what each kind is for, and how to add to

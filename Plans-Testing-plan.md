@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/testing-plan.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/testing-plan.html">Read this page on the documentation site</a></p>
+
 # Meridian — Testing & Integration Testing Plan
 
 > Status: **accepted**. Originally authored in issue #2; this file is the canonical copy.

@@ -1,4 +1,6 @@
 <!-- Generated from docs/tooling/language-server.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/tooling/language-server.html">Read this page on the documentation site</a></p>
+
 # The language server
 
 `meridian lsp` is a [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)

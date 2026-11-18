@@ -1,4 +1,6 @@
 <!-- Generated from docs/tooling/index.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/tooling/index.html">Read this page on the documentation site</a></p>
+
 # Tools for writing Meridian documents
 
 Meridian comes with the tools an author needs while writing, all in the one

@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/interpolation.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/interpolation.html">Read this page on the documentation site</a></p>
+
 # Interpolation, variables and named conditions
 
 An expression can be written inside a value, between `${{` and `}}`. Meridian

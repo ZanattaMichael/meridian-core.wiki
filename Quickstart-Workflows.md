@@ -1,4 +1,6 @@
 <!-- Generated from docs/quickstart/workflows.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/quickstart/workflows.html">Read this page on the documentation site</a></p>
+
 # Worked workflows
 
 A workflow is several documents given to one `meridian` command. This page walks

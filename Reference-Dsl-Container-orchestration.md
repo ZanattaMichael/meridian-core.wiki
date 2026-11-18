@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/container-orchestration.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/container-orchestration.html">Read this page on the documentation site</a></p>
+
 # The container orchestration flavour
 
 Container orchestration tools hand objects to a cluster, and the cluster's

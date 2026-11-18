@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/security.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/security.html">Read this page on the documentation site</a></p>
+
 # Security & Secrets Handling Model
 
 > Status: **accepted**. Resolves issue #8.

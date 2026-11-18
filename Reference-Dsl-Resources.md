@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/resources.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/resources.html">Read this page on the documentation site</a></p>
+
 # Resources: `id`, `type`, `state`, `params`
 
 A resource is one thing a document wants to be true: a package installed, a

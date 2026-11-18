@@ -1,4 +1,6 @@
 <!-- Generated from docs/tooling/other-editors.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/tooling/other-editors.html">Read this page on the documentation site</a></p>
+
 # Other editors
 
 Any editor with a Language Server Protocol client can use

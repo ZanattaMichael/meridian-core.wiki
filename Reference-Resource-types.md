@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/resource-types.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/resource-types.html">Read this page on the documentation site</a></p>
+
 # The configuration management resource types
 
 The `ansible`, `puppet`, `openvox`, `chef`, `salt` and `cloud-init` targets share

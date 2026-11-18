@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/modules-and-versioning.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/modules-and-versioning.html">Read this page on the documentation site</a></p>
+
 # Modules and Versioning
 
 > Status: **built**: modules, enforced versioning and module signing landed as pull

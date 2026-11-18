@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0013-registry-logins-from-docker-auths-only.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0013-registry-logins-from-docker-auths-only.html">Read this page on the documentation site</a></p>
+
 # Registry logins are read only from Docker's `auths`
 
 | | |

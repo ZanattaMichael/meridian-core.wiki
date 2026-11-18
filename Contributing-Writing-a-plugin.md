@@ -1,4 +1,6 @@
 <!-- Generated from docs/contributing/writing-a-plugin.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/contributing/writing-a-plugin.html">Read this page on the documentation site</a></p>
+
 # Writing a plugin
 
 A plugin teaches Meridian one tool. It compiles a Meridian document into the

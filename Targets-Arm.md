@@ -1,4 +1,6 @@
 <!-- Generated from docs/targets/arm.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/targets/arm.html">Read this page on the documentation site</a></p>
+
 # Target: `arm`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-arm.svg" width="72" alt="Meridian ARM plugin logo">

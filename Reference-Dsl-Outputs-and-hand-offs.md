@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/outputs-and-hand-offs.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/outputs-and-hand-offs.html">Read this page on the documentation site</a></p>
+
 # Outputs and hand-offs: `outputs`, `targetHost` and `imports`
 
 Resources inside a document are tied together by

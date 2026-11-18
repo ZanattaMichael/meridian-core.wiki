@@ -1,4 +1,6 @@
 <!-- Generated from docs/targets/cloudformation.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/targets/cloudformation.html">Read this page on the documentation site</a></p>
+
 # Target: `cloudformation`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-cloudformation.svg" width="72" alt="Meridian CloudFormation plugin logo">

@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0003-editors-treat-every-when-as-true.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0003-editors-treat-every-when-as-true.html">Read this page on the documentation site</a></p>
+
 # With no data given, editors treat every `when` as true
 
 | | |

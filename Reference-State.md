@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/state.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/state.html">Read this page on the documentation site</a></p>
+
 # State, runs and backends
 
 What Meridian keeps about its own runs, where, and in what form. The reasons

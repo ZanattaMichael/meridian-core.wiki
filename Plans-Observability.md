@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/observability.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/observability.html">Read this page on the documentation site</a></p>
+
 # Observability, Logging & Diagnostics
 
 > Status: **accepted**. Resolves issue #6.

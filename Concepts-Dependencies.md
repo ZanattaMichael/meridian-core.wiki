@@ -1,4 +1,6 @@
 <!-- Generated from docs/concepts/dependencies.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/concepts/dependencies.html">Read this page on the documentation site</a></p>
+
 # Dependencies and notifications
 
 A resource can relate to another in two ways. They look similar and mean

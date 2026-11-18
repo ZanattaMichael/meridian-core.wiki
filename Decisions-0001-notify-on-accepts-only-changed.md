@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0001-notify-on-accepts-only-changed.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0001-notify-on-accepts-only-changed.html">Read this page on the documentation site</a></p>
+
 # A notify's `on` accepts only `changed`
 
 | | |

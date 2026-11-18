@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/compile-rules.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/compile-rules.html">Read this page on the documentation site</a></p>
+
 # Compile rules reference
 
 Compile rules are policies over the layers of a hierarchy, checked before

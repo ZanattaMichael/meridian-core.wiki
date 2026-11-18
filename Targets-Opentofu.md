@@ -1,4 +1,6 @@
 <!-- Generated from docs/targets/opentofu.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/targets/opentofu.html">Read this page on the documentation site</a></p>
+
 # Target: `opentofu`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-opentofu.svg" width="72" alt="Meridian OpenTofu plugin logo">

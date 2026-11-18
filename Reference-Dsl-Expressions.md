@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/expressions.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/expressions.html">Read this page on the documentation site</a></p>
+
 # Expressions and functions
 
 Meridian has one expression language. Today it is what a

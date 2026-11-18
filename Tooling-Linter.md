@@ -1,4 +1,6 @@
 <!-- Generated from docs/tooling/linter.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/tooling/linter.html">Read this page on the documentation site</a></p>
+
 # The linter
 
 ```

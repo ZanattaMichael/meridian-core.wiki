@@ -1,4 +1,6 @@
 <!-- Generated from docs/quickstart/first-two-stage.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/quickstart/first-two-stage.html">Read this page on the documentation site</a></p>
+
 # A two-stage workflow
 
 Most real work has two halves: something creates a machine, and something else

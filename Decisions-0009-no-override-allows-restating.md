@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0009-no-override-allows-restating.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0009-no-override-allows-restating.html">Read this page on the documentation site</a></p>
+
 # `no-override` allows restating a value and `final` does not
 
 | | |

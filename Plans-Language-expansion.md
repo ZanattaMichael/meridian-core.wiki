@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/language-expansion.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/language-expansion.html">Read this page on the documentation site</a></p>
+
 # Language expansion: expressions, data, reuse, endpoints, secrets, workflows and run state
 
 **Status: accepted, being built in phases.** The owner accepted this design

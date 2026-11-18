@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/plugin-signatures.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/plugin-signatures.html">Read this page on the documentation site</a></p>
+
 # Plugin signatures
 
 A plugin is a program that `meridian` starts with your own rights. Before it

@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0002-labels-select-documents-only.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0002-labels-select-documents-only.html">Read this page on the documentation site</a></p>
+
 # `metadata.labels` select documents and are not passed to plugins
 
 | | |

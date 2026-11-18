@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/reporting.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/reporting.html">Read this page on the documentation site</a></p>
+
 # Reports and sinks
 
 What a run tells people and other systems, and how to get it where you need

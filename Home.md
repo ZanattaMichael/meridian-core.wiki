@@ -1,14 +1,27 @@
 <!-- Generated from docs/index.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/index.html">Read this page on the documentation site</a></p>
+
 # Meridian
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/banner/meridian-banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/banner/meridian-banner-light.svg" alt="Meridian: one DSL for everything" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/banner/meridian-banner-dark-animated.svg">
+  <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/banner/meridian-banner-light-animated.svg" alt="Meridian: one DSL for everything" width="100%">
 </picture>
 
 Meridian is one declarative language that compiles to Ansible, Puppet, Chef, DSC,
 cloud-init, Terraform, CloudFormation, Bicep, ARM templates, Pulumi, Docker Compose, Kubernetes and Helm, and then drives
 the tool you chose to plan and apply it.
+
+These pages are published at <https://zanattamichael.github.io/meridian-core/>, with
+search and a sidebar, and as the repository's
+[wiki](https://github.com/ZanattaMichael/meridian-core/wiki). Both are built from
+[`docs/`](https://github.com/ZanattaMichael/meridian-core/tree/main/docs) on every merge.
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/graphics/meridian-architecture.svg" alt="Meridian architecture: documents go into the core, the core speaks to one plugin per target over the plugin protocol, and each plugin drives its own tool" width="100%"></p>
+
+The core knows the language and nothing about any tool. Each plugin knows one tool and
+nothing about the others. [How it fits together](Reference-Dsl-How-it-fits-together)
+follows one document through both.
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/generated/meridian-plugin-map.svg" alt="One Meridian document goes through the core to a plugin for each tool, grouped by category" width="100%"></p>
 
@@ -57,6 +70,19 @@ byte. The reasons, the layout and the order of work are in
 | [Running safely](Concepts-Run-safety) | one run at a time, the record of every run, resuming a failed run, putting one back, finding drift, asking a policy first, sharing state |
 | [Compile rules](Concepts-Compile-rules) | policies over layered configuration: what a layer may and may not override, checked before anything is compiled |
 | [How a secret is held in memory](Concepts-Secrets-in-memory) | locked, wiped memory, the hardened process, how a secret reaches a tool, and what is not promised |
+
+| In pictures | |
+|---|---|
+| [The architecture](Reference-Dsl-How-it-fits-together#the-same-thing-as-an-architecture) | documents, the core, the plugin protocol, the plugins by category, and the tools |
+| [The path of a document](Reference-Dsl-How-it-fits-together) | nine steps from a file to a tool that has run, and how far each command goes |
+| [Kinds and categories](Concepts-Ir-overview#two-kinds) | which kind of document each plugin category takes |
+| [The two stages](Concepts-Two-stage-architecture) | an Infrastructure stage hands one declared value to a ResourceSet stage |
+| [A secret's path](Concepts-Secrets-in-memory) | from a provider into locked memory, as a reference everywhere else, to the tool by a private file |
+| [A run](Concepts-Run-safety) | the lock, the policy check, the record, the run-state, and what happens when a stage fails |
+| [Modules](Reference-Modules) | the manifest, the sources, the lockfile, and what every run verifies |
+
+Each picture is drawn by [`tools/wiki/graphics.py`](https://github.com/ZanattaMichael/meridian-core/blob/main/tools/wiki/graphics.py)
+and checked against the file in every build, so none can fall behind the script that describes it.
 
 | Editor and authoring tools | |
 |---|---|
@@ -130,9 +156,10 @@ plugins.
 
 Security reports go through [`SECURITY.md`](https://github.com/ZanattaMichael/meridian-core/blob/main/SECURITY.md), not the issue tracker.
 
-These pages are published as a site and as the repository's wiki by a pipeline;
-[how the wiki is published](Contributing-Documentation-site) describes it and what a
-new page needs.
+These pages are published as [the documentation site](https://zanattamichael.github.io/meridian-core/)
+and as the repository's [wiki](https://github.com/ZanattaMichael/meridian-core/wiki) by a
+pipeline; [how the documentation is published](Contributing-Documentation-site)
+describes it, what a new page needs, and how the graphics and the animated theme are made.
 
 ## Reading order
 

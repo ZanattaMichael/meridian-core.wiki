@@ -1,4 +1,6 @@
 <!-- Generated from docs/tooling/schema-sync.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/tooling/schema-sync.html">Read this page on the documentation site</a></p>
+
 # Tool schemas: completion for a tool's own types
 
 ```

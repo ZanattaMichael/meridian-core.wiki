@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/secrets.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/secrets.html">Read this page on the documentation site</a></p>
+
 # Secrets
 
 A secret is a value a document needs and must not contain: a password, a
@@ -247,7 +249,9 @@ same message.
 A secret in a resource's `params` is meant for the tool: a password in a
 database resource, a key in a file. It never reaches the tool through the
 compiled files. The target compiles a **reference** to the secret, by name, and
-hands the tool the **value** by a private channel when the stage runs.
+hands the tool the **value** by a private channel when the stage runs. The
+whole path, from the provider to the tool, is drawn in
+[how a secret is held in memory](Concepts-Secrets-in-memory).
 
 ```yaml
 spec:

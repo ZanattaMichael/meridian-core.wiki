@@ -1,4 +1,6 @@
 <!-- Generated from docs/concepts/secrets-in-memory.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/concepts/secrets-in-memory.html">Read this page on the documentation site</a></p>
+
 # How a secret is held in memory
 
 A password that Meridian fetches for a tool exists in Meridian's memory for a
@@ -9,12 +11,17 @@ in [the language plan](Plans-Language-expansion#115-holding-a-secret-in-memory).
 Everything here lives in one crate, `meridian-secret`. No other crate holds
 the bytes of a secret.
 
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/graphics/meridian-secrets-flow.svg" alt="How a secret moves: from a provider into locked memory, as a reference everywhere else, and to the tool by a private file at run time" width="100%"></p>
+
 > **Where this stands.** A document can declare secrets and read them: see
 > [the secrets reference](Reference-Dsl-Secrets). A secret can decide a
 > `when` today, `meridian secret check` says whether each would be found, and
 > a credential can be resolved outside a run, a secret can name several
 > places and be kept in the operating system's own stores, and
-> `meridian secret set` puts it there. Handing a secret to a tool comes next.
+> `meridian secret set` puts it there. A secret in a resource's params is
+> handed to the tool by a private file on the targets that
+> [take one](Reference-Dsl-Secrets#handing-a-secret-to-a-tool), and a
+> [credential's](Reference-Dsl-Credentials) secret fields the same way.
 
 ## The promise, and its limit
 

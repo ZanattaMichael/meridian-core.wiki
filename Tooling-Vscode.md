@@ -1,4 +1,6 @@
 <!-- Generated from docs/tooling/vscode.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/tooling/vscode.html">Read this page on the documentation site</a></p>
+
 # Visual Studio Code
 
 The Meridian extension gives VS Code completion, hover documentation, errors

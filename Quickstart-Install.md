@@ -1,4 +1,6 @@
 <!-- Generated from docs/quickstart/install.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/quickstart/install.html">Read this page on the documentation site</a></p>
+
 # Install
 
 Meridian is the `meridian` command and one plugin binary per target. They are

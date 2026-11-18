@@ -1,4 +1,6 @@
 <!-- Generated from docs/targets/chef.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/targets/chef.html">Read this page on the documentation site</a></p>
+
 # Target: `chef`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-chef.svg" width="72" alt="Meridian Chef plugin logo">

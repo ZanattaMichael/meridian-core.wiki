@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/capability-matrix.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/capability-matrix.html">Read this page on the documentation site</a></p>
+
 # Capability matrix
 
 What each target can express, as each plugin itself declares it. This page is

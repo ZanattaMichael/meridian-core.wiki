@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0010-group-paths-are-case-sensitive.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0010-group-paths-are-case-sensitive.html">Read this page on the documentation site</a></p>
+
 # Group and layer paths are case-sensitive
 
 | | |

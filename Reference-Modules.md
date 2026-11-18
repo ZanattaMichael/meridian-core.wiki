@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/modules.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/modules.html">Read this page on the documentation site</a></p>
+
 # Modules
 
 A module is Meridian configuration packaged so that someone else can use it:
@@ -6,6 +8,8 @@ documents, the data they read, and a manifest that gives the package a name and
 a version. A project says which modules it needs and where each comes from.
 Meridian fetches them, records exactly what it fetched, and checks on every run
 that nothing has changed since.
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/graphics/meridian-modules-flow.svg" alt="Modules: a manifest names what a project needs, install fetches and pins it in the lockfile, and every run verifies the pin without fetching" width="100%"></p>
 
 **What it does**
 

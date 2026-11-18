@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0015-plugin-signatures-require-in-a-release.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0015-plugin-signatures-require-in-a-release.html">Read this page on the documentation site</a></p>
+
 # Plugin signatures default to `require` in a release and `off` from source
 
 | | |

@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0014-lock-file-does-not-record-the-signer.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0014-lock-file-does-not-record-the-signer.html">Read this page on the documentation site</a></p>
+
 # The lock file does not record who signed a module
 
 | | |

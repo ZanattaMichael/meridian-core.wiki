@@ -1,4 +1,6 @@
 <!-- Generated from docs/targets/puppet.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/targets/puppet.html">Read this page on the documentation site</a></p>
+
 # Target: `puppet`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-puppet.svg" width="72" alt="Meridian Puppet plugin logo">

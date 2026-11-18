@@ -1,4 +1,6 @@
 <!-- Generated from docs/contributing/real-tool-tests.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/contributing/real-tool-tests.html">Read this page on the documentation site</a></p>
+
 # Real-tool tests
 
 Every plugin has two kinds of test for the half that runs its tool.

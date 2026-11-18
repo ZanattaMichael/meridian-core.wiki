@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0011-no-central-module-index.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0011-no-central-module-index.html">Read this page on the documentation site</a></p>
+
 # There is no central module index
 
 | | |

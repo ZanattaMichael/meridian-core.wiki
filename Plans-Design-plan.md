@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/design-plan.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/design-plan.html">Read this page on the documentation site</a></p>
+
 # Meridian — Design Plan
 
 > Status: **accepted**. Originally authored in issue #1; this file is the canonical copy.

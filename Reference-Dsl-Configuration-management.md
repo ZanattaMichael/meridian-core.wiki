@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/configuration-management.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/configuration-management.html">Read this page on the documentation site</a></p>
+
 # The configuration management flavour
 
 Configuration management tools log in to a machine, or run on it, and converge

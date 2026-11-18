@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0004-placed-values-are-literal.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0004-placed-values-are-literal.html">Read this page on the documentation site</a></p>
+
 # A value placed by interpolation is always literal text
 
 | | |

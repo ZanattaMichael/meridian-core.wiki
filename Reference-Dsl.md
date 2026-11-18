@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/index.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/index.html">Read this page on the documentation site</a></p>
+
 # The Meridian language
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-core.svg" width="72" alt="Meridian logo">

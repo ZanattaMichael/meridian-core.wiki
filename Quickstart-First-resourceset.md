@@ -1,4 +1,6 @@
 <!-- Generated from docs/quickstart/first-resourceset.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/quickstart/first-resourceset.html">Read this page on the documentation site</a></p>
+
 # Your first ResourceSet
 
 A ResourceSet describes how one machine that already exists should be

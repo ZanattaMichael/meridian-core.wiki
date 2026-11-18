@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/report-server.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/report-server.html">Read this page on the documentation site</a></p>
+
 # The report server
 
 `meridian-report-server` is an optional place to send the events of your

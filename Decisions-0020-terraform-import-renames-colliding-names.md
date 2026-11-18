@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0020-terraform-import-renames-colliding-names.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0020-terraform-import-renames-colliding-names.html">Read this page on the documentation site</a></p>
+
 # Terraform import renames colliding names
 
 | | |

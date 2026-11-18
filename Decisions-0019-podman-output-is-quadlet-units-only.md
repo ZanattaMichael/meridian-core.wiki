@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0019-podman-output-is-quadlet-units-only.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0019-podman-output-is-quadlet-units-only.html">Read this page on the documentation site</a></p>
+
 # Podman output is Quadlet units only
 
 | | |

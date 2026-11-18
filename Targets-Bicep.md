@@ -1,4 +1,6 @@
 <!-- Generated from docs/targets/bicep.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/targets/bicep.html">Read this page on the documentation site</a></p>
+
 # Target: `bicep`
 
 <img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-bicep.svg" width="72" alt="Meridian Bicep plugin logo">

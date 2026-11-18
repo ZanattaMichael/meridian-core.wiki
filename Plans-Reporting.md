@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/reporting.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/reporting.html">Read this page on the documentation site</a></p>
+
 # Reporting: what a run tells people and other systems
 
 Status: **built** (pull request 70, merged 2026-11-17); this note is the design. The owner chose on 2026-11-17 to stream locally, export

@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/references.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/references.html">Read this page on the documentation site</a></p>
+
 # References
 
 A reference puts a value from one resource into another, or into an output.

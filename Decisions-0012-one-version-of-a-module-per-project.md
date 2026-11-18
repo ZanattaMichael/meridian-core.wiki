@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0012-one-version-of-a-module-per-project.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0012-one-version-of-a-module-per-project.html">Read this page on the documentation site</a></p>
+
 # One version of each module per project
 
 | | |

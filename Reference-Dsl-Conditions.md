@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/conditions.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/conditions.html">Read this page on the documentation site</a></p>
+
 # Conditions: `when` and `runtimeWhen`
 
 A resource can carry two conditions. They look alike and are decided at two

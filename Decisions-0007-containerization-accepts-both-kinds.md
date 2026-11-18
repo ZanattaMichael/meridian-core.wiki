@@ -1,4 +1,6 @@
 <!-- Generated from docs/decisions/0007-containerization-accepts-both-kinds.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/decisions/0007-containerization-accepts-both-kinds.html">Read this page on the documentation site</a></p>
+
 # Containerization accepts both document kinds
 
 | | |

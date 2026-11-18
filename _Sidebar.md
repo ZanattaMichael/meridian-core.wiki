@@ -1,6 +1,8 @@
-<p align="center"><a href="Home"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-core.svg" alt="Meridian" width="72"></a></p>
+<p align="center"><a href="Home"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/branding/logos/meridian-core-animated.svg" alt="Meridian" width="72"></a></p>
 
 **[Meridian](Home)**
+
+[Documentation site](https://zanattamichael.github.io/meridian-core/) · [Repository](https://github.com/ZanattaMichael/meridian-core)
 
 **Quickstart**
 
@@ -94,7 +96,7 @@
 
 **Contributing**
 
-- [How the wiki is published](Contributing-Documentation-site)
+- [How the documentation is published](Contributing-Documentation-site)
 - [Real-tool tests](Contributing-Real-tool-tests)
 - [Releasing Meridian](Contributing-Releasing)
 - [How Meridian is tested](Contributing-Testing)

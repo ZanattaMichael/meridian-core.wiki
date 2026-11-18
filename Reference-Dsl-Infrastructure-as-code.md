@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/dsl/infrastructure-as-code.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/dsl/infrastructure-as-code.html">Read this page on the documentation site</a></p>
+
 # The infrastructure as code flavour
 
 Infrastructure as code tools create things through an API, keep track of what

@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/conformance-matrix.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/conformance-matrix.html">Read this page on the documentation site</a></p>
+
 # Conformance matrix
 
 What happens to the same document on each target that shares the

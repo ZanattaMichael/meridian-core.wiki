@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/README.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/index.html">Read this page on the documentation site</a></p>
+
 # Planning documents
 
 These are the designs the code was built from. Each one began life as a GitHub issue

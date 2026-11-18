@@ -1,4 +1,6 @@
 <!-- Generated from docs/reference/compatibility.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/reference/compatibility.html">Read this page on the documentation site</a></p>
+
 # Compatibility
 
 Which versions of what work together. Meridian has four things that carry a

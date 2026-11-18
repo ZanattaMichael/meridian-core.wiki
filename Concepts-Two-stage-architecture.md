@@ -1,8 +1,12 @@
 <!-- Generated from docs/concepts/two-stage-architecture.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/concepts/two-stage-architecture.html">Read this page on the documentation site</a></p>
+
 # The two-stage architecture
 
 Meridian has two kinds of document, `Infrastructure` and `ResourceSet`, and runs
 them as two stages. This page says why they are not one.
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/graphics/meridian-two-stage-workflow.svg" alt="An Infrastructure stage creates the machine and promises an output; a ResourceSet stage names that output as its host" width="100%"></p>
 
 ## They answer different questions
 

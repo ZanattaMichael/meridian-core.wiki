@@ -1,4 +1,6 @@
 <!-- Generated from docs/plans/run-safety.md. Edit that file, not this page. -->
+<p align="right"><a href="https://zanattamichael.github.io/meridian-core/plans/run-safety.html">Read this page on the documentation site</a></p>
+
 # Run safety: state, locking, resume, rollback, drift, policy and imports
 
 Status: **built**, as pull request 60, merged 2026-11-17. This note was
