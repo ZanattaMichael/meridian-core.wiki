@@ -40,6 +40,7 @@
 - [Capability matrix](Reference-Capability-matrix)
 - [Conformance matrix](Reference-Conformance-matrix)
 - [Lint rules](Reference-Lint)
+- [Machine-readable output: --output json](Reference-Cli-json)
 - [Compatibility](Reference-Compatibility)
 - [Compile rules reference](Reference-Compile-rules)
 - [Error kinds and codes](Reference-Errors)
@@ -136,6 +137,7 @@
 - [An error's kind is a fixed code that is never reused](Decisions-0026-error-codes-are-fixed-words-and-never-reused)
 - [YAML tags other than !!str are refused, and 08 is text](Decisions-0027-yaml-tags-are-refused-and-08-is-text)
 - [A key reaches a host through an agent Meridian starts](Decisions-0028-a-key-reaches-a-host-through-an-agent-meridian-starts)
+- [A command's JSON result is one object, and a plan with changes exits 2 only when asked](Decisions-0030-json-output-is-one-object-and-plan-exits-2-only-when-asked)
 - [Tool-wide settings live under spec.settings, not in a resource](Decisions-0031-tool-wide-settings-live-under-spec-settings)
 
 **Planning documents**
