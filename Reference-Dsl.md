@@ -46,7 +46,7 @@ flowchart TD
 | This page | every field in one place, with its rules |
 | [How it fits together](Reference-Dsl-How-it-fits-together) | a document's path from file to running tool, step by step, with a worked example |
 | [Resources](Reference-Dsl-Resources) | `id`, `type`, `state`, `params` in depth |
-| [Common infrastructure types](Reference-Dsl-Common-infrastructure-types) | `network`, `subnet`, `firewall`, `address`, `vm`: written once, compiled to each cloud's own resources by Terraform and Bicep |
+| [Common infrastructure types](Reference-Dsl-Common-infrastructure-types) | `network`, `subnet`, `firewall`, `address`, `vm`: written once, compiled to each cloud's own resources by Terraform, OpenTofu, CloudFormation, Bicep and ARM |
 | [`dependsOn`](Reference-Dsl-Dependson) | order: how the sort works, cycles, what each tool makes of it |
 | [`notifies`](Reference-Dsl-Notifies) | reactions: native, synthetic, refused; the actions each target takes |
 | [Conditions](Reference-Dsl-Conditions) | `runtimeWhen` and `when` |
