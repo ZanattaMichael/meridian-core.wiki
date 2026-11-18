@@ -139,6 +139,7 @@
 - [A key reaches a host through an agent Meridian starts](Decisions-0028-a-key-reaches-a-host-through-an-agent-meridian-starts)
 - [A command's JSON result is one object, and a plan with changes exits 2 only when asked](Decisions-0030-json-output-is-one-object-and-plan-exits-2-only-when-asked)
 - [Tool-wide settings live under spec.settings, not in a resource](Decisions-0031-tool-wide-settings-live-under-spec-settings)
+- [A configuration management target takes its tool's own types beside the six, and a native name a shared type has taken is written native/<name>](Decisions-0032-native-types-beside-the-six-and-a-prefix-for-colliding-names)
 
 **Planning documents**
 

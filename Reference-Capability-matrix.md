@@ -40,7 +40,7 @@ compiled, with the reason. Each target's own page says how it does what it can.
 
 | Target | Category | Resource types | notifies | runtimeWhen | plan | apply | outputs | inputs | secrets | credentials | import | schemas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [ansible](Targets-Ansible) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | yes | yes | Ansible playbooks and task files | no |
+| [ansible](Targets-Ansible) | configuration-management | `‹namespace›.‹collection›.‹module›`, `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | yes | yes | Ansible playbooks and task files | yes |
 | [arm](Targets-Arm) | infrastructure-as-code | `‹Namespace›/‹type›`, `deployment`, `parameter` | no | no | yes | yes | yes | yes | yes | no | no | no |
 | [bicep](Targets-Bicep) | infrastructure-as-code | `‹Namespace›/‹type›@‹api-version›`, `deployment` | no | no | yes | yes | yes | no | yes | no | no | no |
 | [chef](Targets-Chef) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | yes | yes | no | no |
