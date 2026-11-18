@@ -146,6 +146,7 @@
 - [A pipeline engine is shown the events and the report, and nothing formatted a second time](Decisions-0033-annotations-come-from-events-and-the-report-only)
 - [A refusal's rule is one of a registry, and the same mistake has the same name on every target](Decisions-0034-a-refusal-rule-is-one-of-a-registry)
 - [The MCP server is a subcommand of meridian, read-only, speaking the protocol itself](Decisions-0035-the-mcp-server-is-a-read-only-subcommand)
+- [A tool's published schema file is fetched over HTTPS, pinned by its hash, and the last copy stands in when the publisher cannot be reached](Decisions-0036-a-published-schema-file-is-fetched-over-https-pinned-by-hash-and-reused-offline)
 
 **Planning documents**
 
