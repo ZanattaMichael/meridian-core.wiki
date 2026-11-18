@@ -53,6 +53,7 @@
 - [The report server](Reference-Report-server)
 - [Reports and sinks](Reference-Reporting)
 - [State, runs and backends](Reference-State)
+- [Testing documents and modules](Reference-Testing)
 - [The Meridian language](Reference-Dsl)
   - [Conditions: when and runtimeWhen](Reference-Dsl-Conditions)
   - [The configuration management flavour](Reference-Dsl-Configuration-management)
@@ -147,6 +148,7 @@
 - [A refusal's rule is one of a registry, and the same mistake has the same name on every target](Decisions-0034-a-refusal-rule-is-one-of-a-registry)
 - [The MCP server is a subcommand of meridian, read-only, speaking the protocol itself](Decisions-0035-the-mcp-server-is-a-read-only-subcommand)
 - [A tool's published schema file is fetched over HTTPS, pinned by its hash, and the last copy stands in when the publisher cannot be reached](Decisions-0036-a-published-schema-file-is-fetched-over-https-pinned-by-hash-and-reused-offline)
+- [A test is a document of cases over compile and plan, and never a script](Decisions-0037-a-test-is-a-document-of-cases-over-compile-and-plan)
 
 **Planning documents**
 

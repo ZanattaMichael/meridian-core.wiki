@@ -63,6 +63,7 @@ byte. The reasons, the layout and the order of work are in
 
 | Operating | |
 |---|---|
+| [Testing documents and modules](Reference-Testing) | `meridian test`: a `Test` document of cases that compile or plan your documents with given data and check the outcome, the files, the rule of a refusal and the changes; JUnit for the pipeline |
 | [Running Meridian in a pipeline](Operations-Running-in-a-pipeline) | one job per engine: a tested GitHub Actions workflow and reviewed snippets for Azure Pipelines, GitLab CI, Buildkite, Jenkins, Argo Workflows, Tekton and Octopus; what the engine owns and what Meridian owns; annotations and job summaries; checking the job's identity first; sharing the record between jobs |
 
 | Concepts | |
@@ -85,6 +86,7 @@ byte. The reasons, the layout and the order of work are in
 | [A run](Concepts-Run-safety) | the lock, the policy check, the record, the run-state, and what happens when a stage fails |
 | [Modules](Reference-Modules) | the manifest, the sources, the lockfile, and what every run verifies |
 | [Inside a pipeline engine](Operations-Running-in-a-pipeline) | the engine's band above Meridian's: the job runs `meridian apply`, and the events come back as annotations and a summary |
+| [A test](Reference-Testing) | a Test document's cases, each compiled or planned in a scratch directory, and the checks over what came out |
 
 Each picture is drawn by [`tools/wiki/graphics.py`](https://github.com/ZanattaMichael/meridian-core/blob/main/tools/wiki/graphics.py)
 and checked against the file in every build, so none can fall behind the script that describes it.
@@ -116,6 +118,7 @@ and checked against the file in every build, so none can fall behind the script 
 | The language item by item | [resources](Reference-Dsl-Resources), [`dependsOn`](Reference-Dsl-Dependson), [`notifies`](Reference-Dsl-Notifies), [conditions](Reference-Dsl-Conditions), [references](Reference-Dsl-References), [outputs and hand-offs](Reference-Dsl-Outputs-and-hand-offs) |
 | The language by segment | how `type`, `state`, `params`, references and notifies are written for [configuration management](Reference-Dsl-Configuration-management), [infrastructure as code](Reference-Dsl-Infrastructure-as-code), [containerization](Reference-Dsl-Containerization) and [container orchestration](Reference-Dsl-Container-orchestration) |
 | [Configuration management resource types](Reference-Resource-types) | `package`, `file`, `service`, `user`, `group`, `exec`, and how each target differs |
+| [Testing documents and modules](Reference-Testing) | `meridian test`: the `Test` document, its cases, expectations and assertions, what `stages` holds, tests in a module, JUnit output |
 | [Modules](Reference-Modules) | packaging configuration to share it: the manifest, sources (path, git, registry), versions, the lockfile, integrity, the `meridian module` commands |
 | [Capability matrix](Reference-Capability-matrix) | generated from the plugins |
 | [Plugin settings](Reference-Plugin-settings) | every setting of every target's runner, how a value is found, how argument lists are split; generated from the plugins |
