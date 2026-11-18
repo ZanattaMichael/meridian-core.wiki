@@ -97,6 +97,7 @@
 **Operations**
 
 - [Importing existing configuration](Operations-Importing)
+- [Running Meridian in a pipeline](Operations-Running-in-a-pipeline)
 
 **Contributing**
 
@@ -140,6 +141,7 @@
 - [A command's JSON result is one object, and a plan with changes exits 2 only when asked](Decisions-0030-json-output-is-one-object-and-plan-exits-2-only-when-asked)
 - [Tool-wide settings live under spec.settings, not in a resource](Decisions-0031-tool-wide-settings-live-under-spec-settings)
 - [A configuration management target takes its tool's own types beside the six, and a native name a shared type has taken is written native/<name>](Decisions-0032-native-types-beside-the-six-and-a-prefix-for-colliding-names)
+- [A pipeline engine is shown the events and the report, and nothing formatted a second time](Decisions-0033-annotations-come-from-events-and-the-report-only)
 
 **Planning documents**
 

@@ -56,6 +56,7 @@ page it affects. The pull request template asks for it.
 | [Terraform import renames colliding names](Decisions-0020-terraform-import-renames-colliding-names) | Targets | proposed |
 | [A secret has one place on each containers target](Decisions-0022-a-secret-has-one-place-on-each-containers-target) | Targets | proposed |
 | [An error's kind is a fixed code that is never reused](Decisions-0026-error-codes-are-fixed-words-and-never-reused) | Core | proposed |
+| [A pipeline engine is shown the events and the report, and nothing formatted a second time](Decisions-0033-annotations-come-from-events-and-the-report-only) | Reporting | proposed |
 | [A command's JSON result is one object, and a plan with changes exits 2 only when asked](Decisions-0030-json-output-is-one-object-and-plan-exits-2-only-when-asked) | Core | proposed |
 | [A key reaches a host through an agent Meridian starts](Decisions-0028-a-key-reaches-a-host-through-an-agent-meridian-starts) | Targets | proposed |
 | [A configuration management target takes its tool's own types beside the six, and a colliding name is written `native/<name>`](Decisions-0032-native-types-beside-the-six-and-a-prefix-for-colliding-names) | Targets | proposed |
