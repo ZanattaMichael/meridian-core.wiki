@@ -111,6 +111,7 @@ and checked against the file in every build, so none can fall behind the script 
 | [Configuration management resource types](Reference-Resource-types) | `package`, `file`, `service`, `user`, `group`, `exec`, and how each target differs |
 | [Modules](Reference-Modules) | packaging configuration to share it: the manifest, sources (path, git, registry), versions, the lockfile, integrity, the `meridian module` commands |
 | [Capability matrix](Reference-Capability-matrix) | generated from the plugins |
+| [Plugin settings](Reference-Plugin-settings) | every setting of every target's runner, how a value is found, how argument lists are split; generated from the plugins |
 | [Conformance matrix](Reference-Conformance-matrix) | the same document on every configuration management target, cell by cell; generated from the plugins |
 | [Compatibility](Reference-Compatibility) | which language versions a build reads, and which plugins it loads; generated from the code |
 | [Compile rules](Reference-Compile-rules) | the rules file, every rule and every refusal, and `meridian rules check` |

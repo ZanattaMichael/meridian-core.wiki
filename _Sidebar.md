@@ -43,6 +43,7 @@
 - [Compatibility](Reference-Compatibility)
 - [Compile rules reference](Reference-Compile-rules)
 - [Modules](Reference-Modules)
+- [Plugin settings](Reference-Plugin-settings)
 - [Plugin signatures](Reference-Plugin-signatures)
 - [Policy checks](Reference-Policy)
 - [The report server](Reference-Report-server)
@@ -127,6 +128,7 @@
 - [Terraform import renames colliding names](Decisions-0020-terraform-import-renames-colliding-names)
 - [A dispatch of the release workflow at a v tag is a release](Decisions-0021-a-dispatch-at-a-tag-is-a-release)
 - [A secret has one place on each containers target](Decisions-0022-a-secret-has-one-place-on-each-containers-target)
+- [Project settings are keyed by the plugin's short names, and the environment wins](Decisions-0023-project-settings-named-by-the-plugin-and-the-environment-wins)
 
 **Planning documents**
 

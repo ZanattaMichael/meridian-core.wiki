@@ -45,6 +45,7 @@ page it affects. The pull request template asks for it.
 | [Plugin signatures default to `require` in a release and `off` from source](Decisions-0015-plugin-signatures-require-in-a-release) | Releases | proposed |
 | [The Windows named pipe can be opened for reading by any local account](Decisions-0016-windows-pipe-readable-by-local-accounts) | Releases | proposed |
 | [A dispatch of the release workflow at a `v*` tag is a release](Decisions-0021-a-dispatch-at-a-tag-is-a-release) | Releases | proposed |
+| [Project settings are keyed by the plugin's short names, and the environment wins](Decisions-0023-project-settings-named-by-the-plugin-and-the-environment-wins) | Plugins | proposed |
 | [cloud-init's `apply` does not touch a machine](Decisions-0017-cloud-init-apply-touches-no-machine) | Targets | proposed |
 | [Helm's plan does not detect live drift](Decisions-0018-helm-plan-does-not-detect-live-drift) | Targets | proposed |
 | [Podman output is Quadlet units only](Decisions-0019-podman-output-is-quadlet-units-only) | Targets | proposed |
