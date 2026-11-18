@@ -126,6 +126,7 @@
 - [Podman output is Quadlet units only](Decisions-0019-podman-output-is-quadlet-units-only)
 - [Terraform import renames colliding names](Decisions-0020-terraform-import-renames-colliding-names)
 - [A dispatch of the release workflow at a v tag is a release](Decisions-0021-a-dispatch-at-a-tag-is-a-release)
+- [A secret has one place on each containers target](Decisions-0022-a-secret-has-one-place-on-each-containers-target)
 
 **Planning documents**
 

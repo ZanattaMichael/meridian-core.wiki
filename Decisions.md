@@ -49,3 +49,4 @@ page it affects. The pull request template asks for it.
 | [Helm's plan does not detect live drift](Decisions-0018-helm-plan-does-not-detect-live-drift) | Targets | proposed |
 | [Podman output is Quadlet units only](Decisions-0019-podman-output-is-quadlet-units-only) | Targets | proposed |
 | [Terraform import renames colliding names](Decisions-0020-terraform-import-renames-colliding-names) | Targets | proposed |
+| [A secret has one place on each containers target](Decisions-0022-a-secret-has-one-place-on-each-containers-target) | Targets | proposed |
