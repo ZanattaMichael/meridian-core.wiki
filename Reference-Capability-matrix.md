@@ -43,7 +43,7 @@ compiled, with the reason. Each target's own page says how it does what it can.
 | [ansible](Targets-Ansible) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | yes | yes | Ansible playbooks and task files | no |
 | [arm](Targets-Arm) | infrastructure-as-code | `‹Namespace›/‹type›`, `deployment`, `parameter` | no | no | yes | yes | yes | yes | yes | no | no | no |
 | [bicep](Targets-Bicep) | infrastructure-as-code | `‹Namespace›/‹type›@‹api-version›`, `deployment` | no | no | yes | yes | yes | no | yes | no | no | no |
-| [chef](Targets-Chef) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | yes | no | no | no |
+| [chef](Targets-Chef) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | yes | yes | no | no |
 | [cloud-init](Targets-Cloud-init) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | synthetic | no | yes | yes | yes | no | no | no | no | no |
 | [cloudformation](Targets-Cloudformation) | infrastructure-as-code | `‹Vendor›::‹Service›::‹Type›`, `stack` | no | no | yes | yes | yes | no | yes | no | no | no |
 | [docker](Targets-Docker) | containerization | `config`, `network`, `project`, `secret`, `service`, `volume` | native and synthetic | no | yes | yes | yes | no | yes | no | Compose files | no |
@@ -51,10 +51,10 @@ compiled, with the reason. Each target's own page says how it does what it can.
 | [helm](Targets-Helm) | container-orchestration | `‹apiVersion›/‹Kind›`, `chart`, `kustomization`, `release`, `values` | synthetic | no | yes | yes | yes | no | yes | no | no | no |
 | [kubernetes](Targets-Kubernetes) | container-orchestration | `‹apiVersion›/‹Kind›`, `cluster` | synthetic | no | yes | yes | yes | no | yes | no | Kubernetes manifests | yes |
 | [opentofu](Targets-Opentofu) | infrastructure-as-code | `‹provider›_‹type›`, `backend`, `data.‹type›`, `encryption`, `ephemeral.‹type›`, `local`, `module`, `provider`, `variable` | synthetic | no | yes | yes | yes | yes | yes | no | OpenTofu configuration files; OpenTofu configuration files in the JSON syntax | yes |
-| [openvox](Targets-Openvox) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | no | yes | yes | no | no | yes | no | no | no |
+| [openvox](Targets-Openvox) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | no | yes | yes | no | no | yes | yes | no | no |
 | [packer](Targets-Packer) | infrastructure-as-code | `data.‹type›`, `error-cleanup-provisioner.‹type›`, `local`, `plugin`, `post-processor.‹type›`, `provisioner.‹type›`, `source.‹builder›`, `variable` | no | no | yes | yes | yes | yes | yes | no | no | no |
-| [podman](Targets-Podman) | containerization | `build`, `container`, `image`, `kube`, `network`, `pod`, `volume` | native | no | yes | yes | yes | no | yes | no | no | no |
+| [podman](Targets-Podman) | containerization | `build`, `container`, `image`, `kube`, `network`, `pod`, `volume` | native | no | yes | yes | yes | no | yes | yes | no | no |
 | [pulumi](Targets-Pulumi) | infrastructure-as-code | `‹package›:‹module›:‹Type›`, `config`, `invoke.‹function›`, `stack` | no | no | yes | yes | yes | yes | yes | no | no | yes |
-| [puppet](Targets-Puppet) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | no | yes | yes | no | no | yes | no | no | no |
-| [salt](Targets-Salt) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | yes | no | no | no |
+| [puppet](Targets-Puppet) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | no | yes | yes | no | no | yes | yes | no | no |
+| [salt](Targets-Salt) | configuration-management | `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | yes | no | no | yes | yes | no | no |
 | [terraform](Targets-Terraform) | infrastructure-as-code | `‹provider›_‹type›`, `backend`, `data.‹type›`, `local`, `module`, `provider`, `variable` | synthetic | no | yes | yes | yes | yes | yes | no | Terraform configuration files; Terraform configuration files in the JSON syntax | yes |
