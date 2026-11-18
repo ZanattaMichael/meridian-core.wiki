@@ -129,6 +129,7 @@
 - [A dispatch of the release workflow at a v tag is a release](Decisions-0021-a-dispatch-at-a-tag-is-a-release)
 - [A secret has one place on each containers target](Decisions-0022-a-secret-has-one-place-on-each-containers-target)
 - [Project settings are keyed by the plugin's short names, and the environment wins](Decisions-0023-project-settings-named-by-the-plugin-and-the-environment-wins)
+- [Shared param kinds are checked once, strictly, for all six configuration management targets](Decisions-0024-shared-param-kinds-are-checked-once-strictly)
 
 **Planning documents**
 
