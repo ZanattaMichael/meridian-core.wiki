@@ -56,9 +56,11 @@ $ meridian lint --fix web.yaml
 fixed 1 finding
 ```
 
-At present one rule has a fix: [`unquoted-mode`](Reference-Lint#unquoted-mode)
-adds the quotes. That one also clears the `invalid-param` error the plugin
-reports on the same line, since the two describe one mistake.
+Two rules have a fix: [`unquoted-mode`](Reference-Lint#unquoted-mode)
+and [`lossy-number`](Reference-Lint#lossy-number) both add quotes around
+a number that was meant as text. The `unquoted-mode` fix also clears the
+`invalid-param` error the plugin reports on the same line, since the two
+describe one mistake.
 
 ## Silencing a rule
 

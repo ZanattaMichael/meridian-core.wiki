@@ -66,6 +66,7 @@
   - [References](Reference-Dsl-References)
   - [Resources: id, type, state, params](Reference-Dsl-Resources)
   - [Secrets](Reference-Dsl-Secrets)
+  - [YAML pitfalls, and what Meridian does about each](Reference-Dsl-Yaml-pitfalls)
 
 **Targets**
 
@@ -133,6 +134,7 @@
 - [Shared param kinds are checked once, strictly, for all six configuration management targets](Decisions-0024-shared-param-kinds-are-checked-once-strictly)
 - [A stop is asked of the plugin, and an interrupted run is not rolled back](Decisions-0025-a-stop-is-asked-of-the-plugin-and-an-interrupted-run-is-not-rolled-back)
 - [An error's kind is a fixed code that is never reused](Decisions-0026-error-codes-are-fixed-words-and-never-reused)
+- [YAML tags other than !!str are refused, and 08 is text](Decisions-0027-yaml-tags-are-refused-and-08-is-text)
 - [A key reaches a host through an agent Meridian starts](Decisions-0028-a-key-reaches-a-host-through-an-agent-meridian-starts)
 
 **Planning documents**
