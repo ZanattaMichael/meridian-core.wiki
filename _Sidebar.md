@@ -39,6 +39,7 @@
 - [The configuration management resource types](Reference-Resource-types)
 - [Capability matrix](Reference-Capability-matrix)
 - [Conformance matrix](Reference-Conformance-matrix)
+- [Refusal rules](Reference-Refusal-rules)
 - [Lint rules](Reference-Lint)
 - [Machine-readable output: --output json](Reference-Cli-json)
 - [Compatibility](Reference-Compatibility)
@@ -142,6 +143,7 @@
 - [Tool-wide settings live under spec.settings, not in a resource](Decisions-0031-tool-wide-settings-live-under-spec-settings)
 - [A configuration management target takes its tool's own types beside the six, and a native name a shared type has taken is written native/<name>](Decisions-0032-native-types-beside-the-six-and-a-prefix-for-colliding-names)
 - [A pipeline engine is shown the events and the report, and nothing formatted a second time](Decisions-0033-annotations-come-from-events-and-the-report-only)
+- [A refusal's rule is one of a registry, and the same mistake has the same name on every target](Decisions-0034-a-refusal-rule-is-one-of-a-registry)
 
 **Planning documents**
 

@@ -119,6 +119,7 @@ and checked against the file in every build, so none can fall behind the script 
 | [Capability matrix](Reference-Capability-matrix) | generated from the plugins |
 | [Plugin settings](Reference-Plugin-settings) | every setting of every target's runner, how a value is found, how argument lists are split; generated from the plugins |
 | [Conformance matrix](Reference-Conformance-matrix) | the same document on every configuration management target, cell by cell; generated from the plugins |
+| [Refusal rules](Reference-Refusal-rules) | every rule a compile-time refusal can carry, what it refuses and what to write instead; generated from the registry and the plugins |
 | [Compatibility](Reference-Compatibility) | which language versions a build reads, and which plugins it loads; generated from the code |
 | [Compile rules](Reference-Compile-rules) | the rules file, every rule and every refusal, and `meridian rules check` |
 | [Error kinds and codes](Reference-Errors) | every kind of error the crates produce, with its fixed code: expressions, stages of a run, modules, compile rules, layered data, keys and signatures |

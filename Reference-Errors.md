@@ -15,9 +15,10 @@ reserved. The tests check that every code in the code is listed here.
 
 This page lists the kinds by the crate that produces them. The messages
 themselves are not listed: they are many, and each says what it needs to
-where it appears. The [lint rules](Reference-Lint) and the
-[compile-rule refusals](Reference-Compile-rules#refusals) have their own pages,
-because each of those is a rule with a name of its own.
+where it appears. The [lint rules](Reference-Lint), the
+[compile-rule refusals](Reference-Compile-rules#refusals) and the
+[refusal rules](Reference-Refusal-rules) a target refuses a document under have their
+own pages, because each of those is a rule with a name of its own.
 
 ## Expressions (`meridian-expr`)
 
