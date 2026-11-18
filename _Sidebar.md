@@ -69,7 +69,7 @@
   - [notifies](Reference-Dsl-Notifies)
   - [Outputs and hand-offs: outputs, targetHost and imports](Reference-Dsl-Outputs-and-hand-offs)
   - [References](Reference-Dsl-References)
-  - [Resources: id, type, state, params](Reference-Dsl-Resources)
+  - [Resources: id, type, state, params, adopt](Reference-Dsl-Resources)
   - [Secrets](Reference-Dsl-Secrets)
   - [YAML pitfalls, and what Meridian does about each](Reference-Dsl-Yaml-pitfalls)
 
@@ -153,6 +153,7 @@
 - [A test is a document of cases over compile and plan, and never a script](Decisions-0037-a-test-is-a-document-of-cases-over-compile-and-plan)
 - [An apply from a saved plan applies that plan or nothing, and the file never holds a value](Decisions-0038-an-apply-from-a-saved-plan-applies-that-or-nothing)
 - [Tool schemas travel as signed OCI bundles, chosen by the types the documents use and pinned by digest](Decisions-0041-tool-schemas-travel-as-signed-oci-bundles-chosen-by-the-types-the-documents-use)
+- [adopt is a field of the resource, and each target says how it adopts](Decisions-0042-adopt-is-a-resource-field-and-a-target-says-how-it-adopts)
 
 **Planning documents**
 
