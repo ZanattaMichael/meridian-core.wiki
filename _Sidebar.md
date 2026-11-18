@@ -136,6 +136,7 @@
 - [An error's kind is a fixed code that is never reused](Decisions-0026-error-codes-are-fixed-words-and-never-reused)
 - [YAML tags other than !!str are refused, and 08 is text](Decisions-0027-yaml-tags-are-refused-and-08-is-text)
 - [A key reaches a host through an agent Meridian starts](Decisions-0028-a-key-reaches-a-host-through-an-agent-meridian-starts)
+- [Tool-wide settings live under spec.settings, not in a resource](Decisions-0031-tool-wide-settings-live-under-spec-settings)
 
 **Planning documents**
 

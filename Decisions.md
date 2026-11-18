@@ -33,6 +33,7 @@ page it affects. The pull request template asks for it.
 | [With no data given, editors treat every `when` as true](Decisions-0003-editors-treat-every-when-as-true) | Language | proposed |
 | [A value placed by interpolation is always literal text](Decisions-0004-placed-values-are-literal) | Language | proposed |
 | [YAML tags other than `!!str` are refused, and `08` is text](Decisions-0027-yaml-tags-are-refused-and-08-is-text) | Language | proposed |
+| [Tool-wide settings live under `spec.settings`, not in a resource](Decisions-0031-tool-wide-settings-live-under-spec-settings) | Language | proposed |
 | [Packer sits under infrastructure as code](Decisions-0005-packer-is-infrastructure-as-code) | Categories | proposed |
 | [cloud-init sits under configuration management](Decisions-0006-cloud-init-is-configuration-management) | Categories | proposed |
 | [Containerization accepts both document kinds](Decisions-0007-containerization-accepts-both-kinds) | Categories | proposed |
