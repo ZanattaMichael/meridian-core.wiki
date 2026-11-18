@@ -41,6 +41,7 @@
 - [The configuration management resource types](Reference-Resource-types)
 - [Capability matrix](Reference-Capability-matrix)
 - [Conformance matrix](Reference-Conformance-matrix)
+- [Conformance matrix for the common infrastructure types](Reference-Infra-conformance-matrix)
 - [Refusal rules](Reference-Refusal-rules)
 - [Lint rules](Reference-Lint)
 - [Machine-readable output: --output json](Reference-Cli-json)
@@ -56,6 +57,7 @@
 - [State, runs and backends](Reference-State)
 - [Testing documents and modules](Reference-Testing)
 - [The Meridian language](Reference-Dsl)
+  - [The common infrastructure types](Reference-Dsl-Common-infrastructure-types)
   - [Conditions: when and runtimeWhen](Reference-Dsl-Conditions)
   - [The configuration management flavour](Reference-Dsl-Configuration-management)
   - [The container orchestration flavour](Reference-Dsl-Container-orchestration)
@@ -152,6 +154,7 @@
 - [A tool's published schema file is fetched over HTTPS, pinned by its hash, and the last copy stands in when the publisher cannot be reached](Decisions-0036-a-published-schema-file-is-fetched-over-https-pinned-by-hash-and-reused-offline)
 - [A test is a document of cases over compile and plan, and never a script](Decisions-0037-a-test-is-a-document-of-cases-over-compile-and-plan)
 - [An apply from a saved plan applies that plan or nothing, and the file never holds a value](Decisions-0038-an-apply-from-a-saved-plan-applies-that-or-nothing)
+- [The common infrastructure types are a small core, checked once and mapped by each target per cloud](Decisions-0040-common-infrastructure-types-are-a-small-core-mapped-per-cloud)
 - [Tool schemas travel as signed OCI bundles, chosen by the types the documents use and pinned by digest](Decisions-0041-tool-schemas-travel-as-signed-oci-bundles-chosen-by-the-types-the-documents-use)
 - [adopt is a field of the resource, and each target says how it adopts](Decisions-0042-adopt-is-a-resource-field-and-a-target-says-how-it-adopts)
 

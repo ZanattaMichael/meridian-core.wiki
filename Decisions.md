@@ -62,6 +62,7 @@ page it affects. The pull request template asks for it.
 | [A refusal's rule is one of a registry, and the same mistake has the same name on every target](Decisions-0034-a-refusal-rule-is-one-of-a-registry) | Core | proposed |
 | [An apply from a saved plan applies that plan or nothing, and the file never holds a value](Decisions-0038-an-apply-from-a-saved-plan-applies-that-or-nothing) | Orchestrator | proposed |
 | [A test is a document of cases over compile and plan, and never a script](Decisions-0037-a-test-is-a-document-of-cases-over-compile-and-plan) | Testing | proposed |
+| [The common infrastructure types are a small core, checked once and mapped by each target per cloud](Decisions-0040-common-infrastructure-types-are-a-small-core-mapped-per-cloud) | Targets | proposed |
 | [A key reaches a host through an agent Meridian starts](Decisions-0028-a-key-reaches-a-host-through-an-agent-meridian-starts) | Targets | proposed |
 | [A configuration management target takes its tool's own types beside the six, and a colliding name is written `native/<name>`](Decisions-0032-native-types-beside-the-six-and-a-prefix-for-colliding-names) | Targets | proposed |
 | [A tool's published schema file is fetched over HTTPS, pinned by its hash, and the last copy stands in offline](Decisions-0036-a-published-schema-file-is-fetched-over-https-pinned-by-hash-and-reused-offline) | Tooling | proposed |

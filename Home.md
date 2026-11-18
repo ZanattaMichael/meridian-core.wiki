@@ -122,12 +122,14 @@ and checked against the file in every build, so none can fall behind the script 
 | [How it fits together](Reference-Dsl-How-it-fits-together) | a document's path from file to running tool, with diagrams and a worked example |
 | The language item by item | [resources](Reference-Dsl-Resources), [`dependsOn`](Reference-Dsl-Dependson), [`notifies`](Reference-Dsl-Notifies), [conditions](Reference-Dsl-Conditions), [references](Reference-Dsl-References), [outputs and hand-offs](Reference-Dsl-Outputs-and-hand-offs) |
 | The language by segment | how `type`, `state`, `params`, references and notifies are written for [configuration management](Reference-Dsl-Configuration-management), [infrastructure as code](Reference-Dsl-Infrastructure-as-code), [containerization](Reference-Dsl-Containerization) and [container orchestration](Reference-Dsl-Container-orchestration) |
+| [Common infrastructure types](Reference-Dsl-Common-infrastructure-types) | `network`, `subnet`, `firewall`, `address`, `vm`: written once, compiled to each cloud's own resources; sizes, images and what each cloud refuses |
 | [Configuration management resource types](Reference-Resource-types) | `package`, `file`, `service`, `user`, `group`, `exec`, and how each target differs |
 | [Testing documents and modules](Reference-Testing) | `meridian test`: the `Test` document, its cases, expectations and assertions, what `stages` holds, tests in a module, JUnit output |
 | [Modules](Reference-Modules) | packaging configuration to share it: the manifest, sources (path, git, registry), versions, the lockfile, integrity, the `meridian module` commands |
 | [Capability matrix](Reference-Capability-matrix) | generated from the plugins |
 | [Plugin settings](Reference-Plugin-settings) | every setting of every target's runner, how a value is found, how argument lists are split; generated from the plugins |
 | [Conformance matrix](Reference-Conformance-matrix) | the same document on every configuration management target, cell by cell; generated from the plugins |
+| [Conformance matrix for the common infrastructure types](Reference-Infra-conformance-matrix) | the same `network`, `subnet`, `firewall`, `address` or `vm` on every target and cloud that maps them; generated from the plugins |
 | [Refusal rules](Reference-Refusal-rules) | every rule a compile-time refusal can carry, what it refuses and what to write instead; generated from the registry and the plugins |
 | [Compatibility](Reference-Compatibility) | which language versions a build reads, and which plugins it loads; generated from the code |
 | [Compile rules](Reference-Compile-rules) | the rules file, every rule and every refusal, and `meridian rules check` |
