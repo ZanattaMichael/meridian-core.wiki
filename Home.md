@@ -103,6 +103,7 @@ and checked against the file in every build, so none can fall behind the script 
 | [The linter](Tooling-Linter) | `meridian lint`: every error in a project, plus probable mistakes |
 | [The JSON Schema](Tooling-Json-schema) | `meridian schema`: validation for editors that only know YAML |
 | [Tool schemas](Tooling-Schema-sync) | `meridian schema sync`: a tool's own types, read once from the tool and cached, so the editor completes and checks them |
+| [Schema bundles](Tooling-Schema-bundles) | the same schemas, signed and published to an OCI registry: a project syncs them with no tool installed, pinned in `meridian.lock` |
 | [The MCP server](Tooling-Mcp-server) | `meridian mcp`: the compiler and the catalogue as tools for an AI model, read-only, with the one diagnostic shape a small model can act on |
 
 | Reference | |

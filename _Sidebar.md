@@ -32,6 +32,7 @@
 - [The linter](Tooling-Linter)
 - [The JSON Schema](Tooling-Json-schema)
 - [The MCP server](Tooling-Mcp-server)
+- [Schema bundles: tool schemas without the tool](Tooling-Schema-bundles)
 - [Tool schemas: completion for a tool's own types](Tooling-Schema-sync)
 
 **Reference**
@@ -151,6 +152,7 @@
 - [A tool's published schema file is fetched over HTTPS, pinned by its hash, and the last copy stands in when the publisher cannot be reached](Decisions-0036-a-published-schema-file-is-fetched-over-https-pinned-by-hash-and-reused-offline)
 - [A test is a document of cases over compile and plan, and never a script](Decisions-0037-a-test-is-a-document-of-cases-over-compile-and-plan)
 - [An apply from a saved plan applies that plan or nothing, and the file never holds a value](Decisions-0038-an-apply-from-a-saved-plan-applies-that-or-nothing)
+- [Tool schemas travel as signed OCI bundles, chosen by the types the documents use and pinned by digest](Decisions-0041-tool-schemas-travel-as-signed-oci-bundles-chosen-by-the-types-the-documents-use)
 
 **Planning documents**
 
