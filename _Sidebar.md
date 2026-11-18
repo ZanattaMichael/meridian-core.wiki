@@ -100,6 +100,7 @@
 **Operations**
 
 - [Importing existing configuration](Operations-Importing)
+- [A saved plan, and applying it from a pull request](Operations-Pull-requests)
 - [Running Meridian in a pipeline](Operations-Running-in-a-pipeline)
 
 **Contributing**
@@ -149,6 +150,7 @@
 - [The MCP server is a subcommand of meridian, read-only, speaking the protocol itself](Decisions-0035-the-mcp-server-is-a-read-only-subcommand)
 - [A tool's published schema file is fetched over HTTPS, pinned by its hash, and the last copy stands in when the publisher cannot be reached](Decisions-0036-a-published-schema-file-is-fetched-over-https-pinned-by-hash-and-reused-offline)
 - [A test is a document of cases over compile and plan, and never a script](Decisions-0037-a-test-is-a-document-of-cases-over-compile-and-plan)
+- [An apply from a saved plan applies that plan or nothing, and the file never holds a value](Decisions-0038-an-apply-from-a-saved-plan-applies-that-or-nothing)
 
 **Planning documents**
 

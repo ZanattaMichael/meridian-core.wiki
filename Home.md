@@ -65,6 +65,7 @@ byte. The reasons, the layout and the order of work are in
 |---|---|
 | [Testing documents and modules](Reference-Testing) | `meridian test`: a `Test` document of cases that compile or plan your documents with given data and check the outcome, the files, the rule of a refusal and the changes; JUnit for the pipeline |
 | [Running Meridian in a pipeline](Operations-Running-in-a-pipeline) | one job per engine: a tested GitHub Actions workflow and reviewed snippets for Azure Pipelines, GitLab CI, Buildkite, Jenkins, Argo Workflows, Tekton and Octopus; what the engine owns and what Meridian owns; annotations and job summaries; checking the job's identity first; sharing the record between jobs |
+| [A saved plan, and applying it from a pull request](Operations-Pull-requests) | `plan --out` writes one plan file, `apply --plan` applies exactly that or refuses; what the file holds and never holds; two GitHub Actions that plan on every push, comment on the pull request and apply after the approval; a GitLab recipe |
 
 | Concepts | |
 |---|---|
@@ -86,6 +87,7 @@ byte. The reasons, the layout and the order of work are in
 | [A run](Concepts-Run-safety) | the lock, the policy check, the record, the run-state, and what happens when a stage fails |
 | [Modules](Reference-Modules) | the manifest, the sources, the lockfile, and what every run verifies |
 | [Inside a pipeline engine](Operations-Running-in-a-pipeline) | the engine's band above Meridian's: the job runs `meridian apply`, and the events come back as annotations and a summary |
+| [A saved plan](Operations-Pull-requests) | `plan --out` writes the file, the reviewer reads it on the pull request, and `apply --plan` compiles again, refuses what has moved, and hands each tool the plan it saved |
 | [A test](Reference-Testing) | a Test document's cases, each compiled or planned in a scratch directory, and the checks over what came out |
 
 Each picture is drawn by [`tools/wiki/graphics.py`](https://github.com/ZanattaMichael/meridian-core/blob/main/tools/wiki/graphics.py)
