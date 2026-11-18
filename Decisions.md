@@ -57,6 +57,7 @@ page it affects. The pull request template asks for it.
 | [A secret has one place on each containers target](Decisions-0022-a-secret-has-one-place-on-each-containers-target) | Targets | proposed |
 | [An error's kind is a fixed code that is never reused](Decisions-0026-error-codes-are-fixed-words-and-never-reused) | Core | proposed |
 | [A pipeline engine is shown the events and the report, and nothing formatted a second time](Decisions-0033-annotations-come-from-events-and-the-report-only) | Reporting | proposed |
+| [The MCP server is a subcommand of `meridian`, read-only, speaking the protocol itself](Decisions-0035-the-mcp-server-is-a-read-only-subcommand) | Tooling | proposed |
 | [A command's JSON result is one object, and a plan with changes exits 2 only when asked](Decisions-0030-json-output-is-one-object-and-plan-exits-2-only-when-asked) | Core | proposed |
 | [A refusal's rule is one of a registry, and the same mistake has the same name on every target](Decisions-0034-a-refusal-rule-is-one-of-a-registry) | Core | proposed |
 | [A key reaches a host through an agent Meridian starts](Decisions-0028-a-key-reaches-a-host-through-an-agent-meridian-starts) | Targets | proposed |

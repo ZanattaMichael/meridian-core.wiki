@@ -15,6 +15,7 @@ Meridian comes with the tools an author needs while writing, all in the one
 | [Linter](Tooling-Linter) | `meridian lint` | the compiler's errors for a whole project, plus things that compile and are probably mistakes |
 | [JSON Schema](Tooling-Json-schema) | `meridian schema` | validation in editors that only know YAML |
 | [Tool schemas](Tooling-Schema-sync) | `meridian schema sync` | completion and checking of a tool's own types (`aws_instance`, `apps/v1/Deployment`), read once from the tool and cached |
+| [MCP server](Tooling-Mcp-server) | `meridian mcp` | the same compiler and catalogue as tools for an AI model, so a small model can write a document that compiles |
 
 ![Writing a resource with completion: the type, its params, and an error for a param the target does not take](https://raw.githubusercontent.com/wiki/ZanattaMichael/meridian-core/tooling/images/writing-a-resource.gif)
 
@@ -31,19 +32,23 @@ flowchart LR
     cache["What each tool says about its own types<br/>(.meridian/schemas, from meridian schema sync)"]
     compiler["meridian compile"]
     lsp["meridian lsp"]
+    mcp["meridian mcp"]
     fmt["meridian fmt"]
     lint["meridian lint"]
     schema["meridian schema"]
     tables --> compiler
     tables --> lsp
+    tables --> mcp
     tables --> fmt
     tables --> lint
     tables --> schema
     plugins --> compiler
     plugins --> lsp
+    plugins --> mcp
     plugins --> lint
     plugins --> schema
     cache --> lsp
+    cache --> mcp
     cache --> lint
     cache --> schema
 ```
