@@ -216,6 +216,7 @@ Two targets can run `tofu`:
 The [OpenTofu page](Targets-Opentofu#opentofu-or-terraform) compares them.
 
 `--policy` needs `opa` (Open Policy Agent 1.0 or later); see [policy](Reference-Policy).
+`--analyze checkov` needs `checkov`, and `--analyze trivy` needs `trivy`; see [analyzers](Reference-Analyzers).
 
 Each tool uses its own credentials and configuration; Meridian stores none. Each
 [target's page](Targets-Ansible) lists the environment variables that set the

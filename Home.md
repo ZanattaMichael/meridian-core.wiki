@@ -35,7 +35,7 @@ The core knows the language; each plugin knows one tool.
 | [Dependencies and notifications](Concepts-Dependencies) | `dependsOn` and `notifies` per tool |
 | [The capability model](Concepts-Capability-model) | why a document compiles exactly or not at all |
 | [The two-stage architecture](Concepts-Two-stage-architecture) | Infrastructure, ResourceSet and the hand-off |
-| [Running safely](Concepts-Run-safety) | locks, run records, resume, rollback, drift, policy |
+| [Running safely](Concepts-Run-safety) | locks, run records, resume, rollback, drift, policy, analyzers |
 | [Compile rules](Concepts-Compile-rules) | what a data layer may override |
 | [Secrets in memory](Concepts-Secrets-in-memory) | how a secret is held and handed to a tool |
 
@@ -73,6 +73,7 @@ The core knows the language; each plugin knows one tool.
 | [Error codes](Reference-Errors) | |
 | [Plugin signatures](Reference-Plugin-signatures) | which plugins may start |
 | [Policy checks](Reference-Policy) | Rego with Open Policy Agent |
+| [Analyzers](Reference-Analyzers) | Checkov, Trivy or any scanner on the compiled files |
 | [State, runs and backends](Reference-State) | |
 | [Reports and sinks](Reference-Reporting) | |
 | [Report server](Reference-Report-server) | |
