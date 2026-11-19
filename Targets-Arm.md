@@ -296,6 +296,8 @@ See the [plugin settings reference](Reference-Plugin-settings#arm).
 
 Operator values and secure parameters are never logged.
 
+[`--tool-debug`](Reference-Cli#asking-a-tool-for-more-output) adds `--verbose` to `az` at level 1 and `--debug` from level 2.
+
 ## Secrets
 
 A [secret](Reference-Dsl-Secrets#handing-a-secret-to-a-tool) becomes a `securestring`

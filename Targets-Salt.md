@@ -647,6 +647,8 @@ The handover is tested two ways:
   secret and checks the value appears in the file and nowhere in Salt's output or
   the plugin's
 
+[`--tool-debug`](Reference-Cli#asking-a-tool-for-more-output) adds `-l info`, `-l debug` or `-l trace` to `salt-call` and `salt-ssh`.
+
 ## Credentials
 
 `targetHost.credential` names the [credential](Reference-Dsl-Credentials) the host is

@@ -73,3 +73,31 @@ compiled, with the reason. Each target's own page says how it does what it can.
 | [puppet](Targets-Puppet) | configuration-management | `‹module›::‹type›`, `‹type›`, `exec`, `file`, `group`, `package`, `service`, `user` | native | no | yes | no | yes | no | no | yes | yes | no | converge | no | yes |
 | [salt](Targets-Salt) | configuration-management | `‹module›.‹function›`, `exec`, `file`, `group`, `package`, `service`, `user` | native | yes | yes | no | yes | no | no | yes | yes | no | converge | no | yes |
 | [terraform](Targets-Terraform) | infrastructure-as-code | `‹provider›_‹type›`, `address`, `backend`, `data.‹type›`, `firewall`, `local`, `module`, `network`, `provider`, `subnet`, `variable`, `vm` | synthetic | no | yes | yes | yes | yes | yes | yes | no | yes | import | Terraform configuration files; Terraform configuration files in the JSON syntax | yes |
+
+## `--tool-debug`
+
+What each level of [`--tool-debug`](Reference-Cli#asking-a-tool-for-more-output)
+adds to the target's tool. A level above the last one a target has uses its
+last; *none* means the target has no debug output and the flag is warned
+about.
+
+| Target | 1 | 2 | 3 |
+|---|---|---|---|
+| [ansible](Targets-Ansible) | `-v` | `-vvv` | `-vvvv` |
+| [arm](Targets-Arm) | `--verbose` | `--debug` | as 2 |
+| [bicep](Targets-Bicep) | `--verbose` | `--debug` | as 2 |
+| [chef](Targets-Chef) | `-l info; chef-run: [log] level info` | `-l debug; chef-run: [log] level debug` | `-l trace; chef-run: [log] level debug` |
+| [cloud-init](Targets-Cloud-init) | `--debug` | as 1 | as 1 |
+| [cloudformation](Targets-Cloudformation) | `--debug` | as 1 | as 1 |
+| [docker](Targets-Docker) | `--log-level debug` | as 1 | as 1 |
+| [dsc](Targets-Dsc) | `$VerbosePreference = 'Continue'` | `$VerbosePreference = 'Continue' $DebugPreference = 'Continue'` | as 2 |
+| [helm](Targets-Helm) | `--debug` | as 1 | as 1 |
+| [kubernetes](Targets-Kubernetes) | `-v=4` | `-v=6` | `-v=8` |
+| [opentofu](Targets-Opentofu) | `TF_LOG=INFO` | `TF_LOG=DEBUG` | `TF_LOG=TRACE` |
+| [openvox](Targets-Openvox) | `--evaltrace; bolt: --log-level info` | `--debug; bolt: --log-level debug` | `--debug --trace; bolt: --log-level trace` |
+| [packer](Targets-Packer) | `PACKER_LOG=1` | as 1 | as 1 |
+| [podman](Targets-Podman) | `100 journal lines of a unit that fails` | `100 journal lines and systemctl status of a unit that fails` | `100 journal lines and systemctl status of a unit that fails, and every unit Quadlet generates` |
+| [pulumi](Targets-Pulumi) | `-v=3 --logtostderr` | `-v=6 --logtostderr` | `-v=9 --logtostderr` |
+| [puppet](Targets-Puppet) | `--evaltrace; bolt: --log-level info` | `--debug; bolt: --log-level debug` | `--debug --trace; bolt: --log-level trace` |
+| [salt](Targets-Salt) | `-l info` | `-l debug` | `-l trace` |
+| [terraform](Targets-Terraform) | `TF_LOG=INFO` | `TF_LOG=DEBUG` | `TF_LOG=TRACE` |
