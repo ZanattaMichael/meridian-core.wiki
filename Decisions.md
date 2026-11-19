@@ -71,3 +71,4 @@ page it affects. The pull request template asks for it.
 | [`adopt` is a field of the resource, and each target says how it adopts](Decisions-0042-adopt-is-a-resource-field-and-a-target-says-how-it-adopts) | Language | proposed |
 | [`meridian retarget` writes a new file from what the old tool reports](Decisions-0043-retarget-writes-a-new-file-from-what-the-old-tool-reports) | Core | proposed |
 | [Tool output is kept, masked, on the machine that ran it, and never in the record](Decisions-0044-tool-output-is-kept-masked-on-the-machine-that-ran) | Runs | proposed |
+| [Credentials come from providers, and passwords only on request](Decisions-0047-credentials-come-from-providers-and-passwords-only-on-request) | Secrets | accepted |
