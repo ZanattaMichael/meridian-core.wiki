@@ -17,24 +17,25 @@ machine.
 
 | Target | Types | Page |
 |---|---|---|
-| `ansible` | the six shared types, and any module by its full name (`ansible.builtin.lineinfile`) | [ansible](Targets-Ansible) |
-| `puppet` | the six shared types, and any Puppet type (`cron`, `mysql::db`, `native/file`) | [puppet](Targets-Puppet) |
-| `chef` | the six shared types, and any Chef resource (`template`, `native/package`) | [chef](Targets-Chef) |
-| `salt` | the six shared types, and any state function (`pkgrepo.managed`) | [salt](Targets-Salt) |
-| `openvox` | the six shared types and any Puppet type, compiled the way `puppet` compiles them | [openvox](Targets-Openvox) |
-| `cloud-init` | the six shared types, limited to what a first boot can do, and any cloud-config module (`ntp`) | [cloud-init](Targets-Cloud-init) |
+| `ansible` | the shared types, and any module by its full name (`ansible.builtin.lineinfile`) | [ansible](Targets-Ansible) |
+| `puppet` | the shared types, and any Puppet type (`cron`, `mysql::db`, `native/file`) | [puppet](Targets-Puppet) |
+| `chef` | the shared types, and any Chef resource (`template`, `native/package`) | [chef](Targets-Chef) |
+| `salt` | the shared types, and any state function (`pkgrepo.managed`) | [salt](Targets-Salt) |
+| `openvox` | the shared types and any Puppet type, compiled the way `puppet` compiles them | [openvox](Targets-Openvox) |
+| `cloud-init` | the shared types, limited to what a first boot can do, and any cloud-config module (`ntp`) | [cloud-init](Targets-Cloud-init) |
 | `dsc` | DSC's own resources | [dsc](Targets-Dsc) |
 
 Two dialects. Shared-dialect targets also take [native types](#native-types-beside-the-six).
 
-## The shared dialect: six types
+## The shared dialect: seven types
 
-`ansible`, `puppet`, `openvox`, `chef`, `salt` and `cloud-init` take the same six types.
+`ansible`, `puppet`, `openvox`, `chef`, `salt` and `cloud-init` take the same seven types.
 Changing `spec.target` moves a document between them, within each tool's limits.
 
 | `type` | Manages | `state` | Required params |
 |---|---|---|---|
 | `package` | an installed package | `present` (default), `absent`, `latest` | `name` |
+| `packageRepository` | an apt or yum repository | `present` (default), `absent` | `name`, `format`, `url` |
 | `service` | a running service | `running` (default), `started`, `stopped` | `name` |
 | `file` | a file or directory | `present` (default) or `file`, `directory`, `absent` | `path` |
 | `user` | a user account | `present` (default), `absent` | `name` |
