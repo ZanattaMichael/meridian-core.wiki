@@ -203,7 +203,7 @@ A package-prefixed name is a provider setting, given with `name` and `value`:
 
 ## Common infrastructure types
 
-`network`, `subnet`, `firewall`, `address` and `vm` are Meridian's own types,
+`network`, `subnet`, `firewall`, `address`, `vm` and `disk` are Meridian's own types,
 and this target turns each into the `aws` or `azure-native` package's own
 ([the common infrastructure types](Reference-Dsl-Common-infrastructure-types)
 has every param and mapping). They make the same resources the Terraform
@@ -222,6 +222,7 @@ location goes to its resource group's.
 | `firewall` | `aws:ec2:SecurityGroup`, an `aws:vpc:SecurityGroupIngressRule` or `...EgressRule` per rule, and an allow-all egress rule when no `out` rule is given | `azure-native:network:NetworkSecurityGroup`, the rules inside it |
 | `address` | `aws:ec2:Eip` | `azure-native:network:PublicIPAddress`, Standard and static |
 | `vm` | `aws:ec2:Instance`, an `aws:ec2:KeyPair`, an `invoke.aws:ec2:getAmi` lookup for an image by name, an `aws:ec2:EipAssociation` | `azure-native:compute:VirtualMachine` and an `azure-native:network:NetworkInterface` (`<id>_nic`) |
+| `disk` | `aws:ebs:Volume` and an `aws:ec2:VolumeAttachment` | `azure-native:compute:Disk`, listed in its vm's `dataDisks` |
 
 Compare [`examples/common/web-pulumi-aws.yaml`](https://github.com/ZanattaMichael/meridian-core/blob/main/examples/common/web-pulumi-aws.yaml)
 and [`web-pulumi-azure.yaml`](https://github.com/ZanattaMichael/meridian-core/blob/main/examples/common/web-pulumi-azure.yaml) with
