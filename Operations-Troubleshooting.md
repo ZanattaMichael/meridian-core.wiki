@@ -11,8 +11,9 @@ Use these in order:
 |---|---|---|
 | 1 | `meridian diagnose` | which step, machine and resource failed, the [cause](Reference-Failure-causes), and what to run next |
 | 2 | `meridian logs` | what the tool printed, [kept on this machine](Reference-State#runsidlogs) |
-| 3 | `meridian apply … --tool-debug --tool-debug-step NAME --resume=RUN` | the same step again, [more verbose](Reference-Cli#asking-a-tool-for-more-output), from where it failed |
-| 4 | `meridian bug-report` | one archive of the run, to attach to an issue |
+| 3 | `meridian inspect RESOURCE <files> --step NAME` | the failed resource as it is now, beside what the document declares |
+| 4 | `meridian apply … --tool-debug --tool-debug-step NAME --resume=RUN` | the same step again, [more verbose](Reference-Cli#asking-a-tool-for-more-output), from where it failed |
+| 5 | `meridian bug-report` | one archive of the run, to attach to an issue |
 
 ## `meridian diagnose`
 
@@ -23,6 +24,7 @@ run 2026-11-18T09-14-03Z-0cc7: apply, failed (1 of 3 steps failed; 2 not run bec
 web  ansible  203.0.113.10  resource-failed
   nginx_conf  template: 'nginx_port' is undefined  site.yaml:42
   next: meridian logs 2026-11-18T09-14-03Z-0cc7 --step web
+  next: meridian inspect nginx_conf site.yaml --step web
   next: meridian apply site.yaml --tool-debug --tool-debug-step web --resume=2026-11-18T09-14-03Z-0cc7
 
 web  ansible  37 machines  unreachable
@@ -55,7 +57,15 @@ not run: app, dns (earlier-step-failed: web)
 | `unreachable` | check the machine, then its log |
 | `auth-failed` | check the credential the step uses, then its log |
 | `compile-refused`, `no-plugin`, `not-supported` | `meridian validate` on the files |
-| anything else | the step's log; for `tool-failed` and `timed-out`, the same command with `--tool-debug`, and `--resume` after an apply |
+| anything else | the step's log; `meridian inspect` on the first resource named; for `tool-failed` and `timed-out`, the same command with `--tool-debug`, and `--resume` after an apply |
 
 `--output json` prints [one object](Reference-Cli-json#diagnose). The
 [MCP server](Tooling-Mcp-server) offers the same as its `diagnose` tool.
+
+## `meridian inspect`
+
+Reads one resource as its tool sees it now: desired, actual, and the properties that
+differ. It compiles only the step that declares the resource and changes nothing; no
+lock is taken. Secrets are masked and never compared. See
+[`inspect`](Reference-Cli#inspect); targets that can are in the
+[capability matrix](Reference-Capability-matrix).

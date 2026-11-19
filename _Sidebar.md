@@ -172,6 +172,7 @@
 - [A failed resource is named with a fixed cause word, and the tool's words stay on the machine that ran](Decisions-0049-a-failed-resource-is-named-with-a-fixed-cause-and-its-words-stay-local)
 - [A lifecycle case provisions, verifies and always destroys](Decisions-0050-a-lifecycle-case-provisions-verifies-and-always-destroys)
 - [meridian diagnose reads the record and runs nothing](Decisions-0051-diagnose-reads-the-record-and-runs-nothing)
+- [meridian inspect reads one resource through an optional plugin call](Decisions-0052-inspect-reads-one-resource-through-an-optional-plugin-call)
 
 **Planning documents**
 
