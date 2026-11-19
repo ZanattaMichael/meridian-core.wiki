@@ -464,6 +464,15 @@ upgraded again; a plan shows it as "may change".
 
 [`--tool-debug`](Reference-Cli#asking-a-tool-for-more-output) adds `--debug` to `helm` at every level.
 
+### Reading a failure
+
+When `helm upgrade` or `helm uninstall` fails, each object Helm names is a
+[resource failure](Reference-State#resource-failures) on its id. With `wait: true`,
+`resource Deployment/shop/web not ready. status: InProgress` is `timed-out`, and
+`status: Failed` is `resource-failed`, with the status as the tool code; a wait that names
+nothing is `timed-out` on the release. Refusals by the API server are read as the
+[Kubernetes target](Targets-Kubernetes#reading-a-failure) reads them.
+
 ## Configuration
 
 Environment variables.
