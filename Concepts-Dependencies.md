@@ -81,8 +81,10 @@ refused, never substituted:
 - Podman: only `restart`.
 - ARM and Bicep: Meridian-run, for the actions their pages list
   ([arm](Targets-Arm#notifications), [bicep](Targets-Bicep#notifications)).
-- CloudFormation, Pulumi and Packer: every notify is refused
-  ([pulumi](Targets-Pulumi#notifications) says what to write instead).
+- CloudFormation and Pulumi: Meridian-run on AWS, for the actions their pages list
+  ([cloudformation](Targets-Cloudformation#notifications),
+  [pulumi](Targets-Pulumi#notifications)).
+- Packer: every notify is refused.
 
 ## Meridian-run notifies
 
