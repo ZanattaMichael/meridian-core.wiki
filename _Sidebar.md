@@ -43,6 +43,7 @@
 - [Conformance matrix](Reference-Conformance-matrix)
 - [Conformance matrix for the common infrastructure types](Reference-Infra-conformance-matrix)
 - [Refusal rules](Reference-Refusal-rules)
+- [Failure causes](Reference-Failure-causes)
 - [Lint rules](Reference-Lint)
 - [Analyzers](Reference-Analyzers)
 - [Machine-readable output: --output json](Reference-Cli-json)
@@ -167,6 +168,7 @@
 - [A --tool-debug level is mapped by each target to its tool's own switch](Decisions-0046-a-tool-debug-level-is-mapped-by-each-target-to-its-own-switch)
 - [Credentials come from providers, and passwords only on request](Decisions-0047-credentials-come-from-providers-and-passwords-only-on-request)
 - [destroy is an optional plugin operation, run last stage first](Decisions-0048-destroy-is-an-optional-plugin-operation-run-last-stage-first)
+- [A failed resource is named with a fixed cause word, and the tool's words stay on the machine that ran](Decisions-0049-a-failed-resource-is-named-with-a-fixed-cause-and-its-words-stay-local)
 
 **Planning documents**
 

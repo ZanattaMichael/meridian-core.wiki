@@ -83,6 +83,7 @@ The core knows the language; each plugin knows one tool.
 | [Conformance matrix](Reference-Conformance-matrix) | generated |
 | [Infra conformance matrix](Reference-Infra-conformance-matrix) | generated |
 | [Refusal rules](Reference-Refusal-rules) | generated |
+| [Failure causes](Reference-Failure-causes) | generated |
 | [Compatibility](Reference-Compatibility) | generated |
 
 | Targets | |
