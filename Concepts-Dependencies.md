@@ -66,6 +66,9 @@ compile warning:
   ([terraform](Targets-Terraform#notifications))
 - OpenTofu: the same `replace_triggered_by`.
   ([opentofu](Targets-Opentofu#notifications))
+- Pulumi: `replacementTrigger` on the notified resource, holding the notifier's
+  properties, which replaces it when they change.
+  ([pulumi](Targets-Pulumi#notifications))
 - cloud-init: the action as a command that runs once, after every other first-boot
   command, unconditionally. ([cloud-init](Targets-Cloud-init#notifications))
 
@@ -81,9 +84,10 @@ refused, never substituted:
 - Podman: only `restart`.
 - ARM and Bicep: Meridian-run, for the actions their pages list
   ([arm](Targets-Arm#notifications), [bicep](Targets-Bicep#notifications)).
-- CloudFormation and Pulumi: Meridian-run on AWS, for the actions their pages list
-  ([cloudformation](Targets-Cloudformation#notifications),
-  [pulumi](Targets-Pulumi#notifications)).
+- Pulumi: `replace` on any resource; other actions Meridian-run on AWS, as its page
+  lists ([pulumi](Targets-Pulumi#notifications)).
+- CloudFormation: Meridian-run on AWS, for the actions its page lists
+  ([cloudformation](Targets-Cloudformation#notifications)).
 - Packer: every notify is refused.
 
 ## Meridian-run notifies
