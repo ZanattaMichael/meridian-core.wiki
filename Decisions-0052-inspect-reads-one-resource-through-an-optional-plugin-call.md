@@ -7,7 +7,7 @@
 |---|---|
 | Area | Runs |
 | Status | **proposed**: made during the work, not yet accepted or changed by the owner |
-| Made in | the pull requests for issue 222: part 1 (core), part 2 (infrastructure targets) |
+| Made in | the pull requests for issue 222: part 1 (core), part 2 (infrastructure targets), part 3 (configuration management) |
 | Where it shows | [the `meridian` command](Reference-Cli#inspect), [`--output json`](Reference-Cli-json#inspect), [Troubleshooting a failed run](Operations-Troubleshooting#meridian-inspect), [the MCP server](Tooling-Mcp-server), [Writing a plugin](Contributing-Writing-a-plugin), [the capability matrix](Reference-Capability-matrix) |
 
 ## The choice
@@ -43,6 +43,17 @@
 
 A name that is an expression, and an ARM deployment to a subscription, are refused with
 `unsupported-inspect`.
+
+## Configuration management (part 3)
+
+| Target | Actual | As declared |
+|---|---|---|
+| Ansible | the module's result: the playbook cut to the task, `--check --diff -v` | `ok` yes, `changed` no |
+| Puppet, OpenVox | `puppet resource TYPE NAME --to_yaml`; over Bolt, `bolt command run` | a `--noop` run of the manifest |
+| Salt | `state.sls_id ID SLS test=True`: comment and would-be changes | `result` true yes, null no |
+| DSC | not given: DscPipelineRunner's result has no properties | `Invoke-DscRunner -Mode Test`, the resource's status |
+| Chef | why-run's lines for the resource | why-run; on another machine refused |
+| cloud-init | refused: nothing to read per resource | |
 
 ## Status
 
