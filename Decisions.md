@@ -76,3 +76,4 @@ page it affects. The pull request template asks for it.
 | [Credentials come from providers, and passwords only on request](Decisions-0047-credentials-come-from-providers-and-passwords-only-on-request) | Secrets | accepted |
 | [`destroy` is an optional plugin operation, run last stage first](Decisions-0048-destroy-is-an-optional-plugin-operation-run-last-stage-first) | Orchestrator | proposed |
 | [A failed resource is named with a fixed cause word, and the tool's words stay on the machine that ran](Decisions-0049-a-failed-resource-is-named-with-a-fixed-cause-and-its-words-stay-local) | Runs | proposed |
+| [`meridian diagnose` reads the record and runs nothing](Decisions-0051-diagnose-reads-the-record-and-runs-nothing) | Runs | proposed |
