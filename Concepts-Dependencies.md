@@ -79,7 +79,9 @@ refused, never substituted:
 - Salt: an action on a `stopped` service is refused.
 - Kubernetes and Helm: only `restart`, on a Deployment, StatefulSet or DaemonSet.
 - Podman: only `restart`.
-- CloudFormation, Bicep, ARM, Pulumi and Packer: every notify is refused
+- ARM and Bicep: Meridian-run, for the actions their pages list
+  ([arm](Targets-Arm#notifications), [bicep](Targets-Bicep#notifications)).
+- CloudFormation, Pulumi and Packer: every notify is refused
   ([pulumi](Targets-Pulumi#notifications) says what to write instead).
 
 ## Meridian-run notifies
