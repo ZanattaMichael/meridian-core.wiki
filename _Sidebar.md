@@ -167,6 +167,7 @@
 - [adopt is a field of the resource, and each target says how it adopts](Decisions-0042-adopt-is-a-resource-field-and-a-target-says-how-it-adopts)
 - [meridian retarget writes a new file from what the old tool reports](Decisions-0043-retarget-writes-a-new-file-from-what-the-old-tool-reports)
 - [Tool output is kept, masked, on the machine that ran it, and never in the record](Decisions-0044-tool-output-is-kept-masked-on-the-machine-that-ran)
+- [Package-manager listings are sent by a workflow and start private](Decisions-0045-package-manager-listings-start-private)
 - [A --tool-debug level is mapped by each target to its tool's own switch](Decisions-0046-a-tool-debug-level-is-mapped-by-each-target-to-its-own-switch)
 - [Credentials come from providers, and passwords only on request](Decisions-0047-credentials-come-from-providers-and-passwords-only-on-request)
 - [destroy is an optional plugin operation, run last stage first](Decisions-0048-destroy-is-an-optional-plugin-operation-run-last-stage-first)
