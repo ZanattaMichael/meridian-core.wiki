@@ -428,3 +428,9 @@ Compiled output: [`plugins/arm/testdata`](https://github.com/ZanattaMichael/meri
 ## ARM and Bicep
 
 Use `arm` when you need the JSON template itself; otherwise see [Bicep](Targets-Bicep).
+
+## Inspecting one resource
+
+[`meridian inspect`](Reference-Cli#inspect) works as on
+[Bicep](Targets-Bicep#inspecting-one-resource). A deployment to a subscription, and a name that is
+an expression, are refused with `unsupported-inspect`.
