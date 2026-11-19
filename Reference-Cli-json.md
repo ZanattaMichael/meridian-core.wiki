@@ -151,8 +151,11 @@ The fields every stage has: `name`, `kind` (`Infrastructure` or
 [conditions](Reference-Dsl-Conditions) left out: `subject` and `condition`),
 `policy` (`null` when no [policy](Reference-Policy) was asked; otherwise `allowed`,
 `asked`, `deny` and `warn`), `analyses` (one per [analyzer](Reference-Analyzers)
-named with `--analyze`, in order; empty otherwise) and `previousGood` (the
-artifact hash a rollback goes back to, or `null`).
+named with `--analyze`, in order; empty otherwise), `actions` (the
+stage's [Meridian-run notifies](Concepts-Dependencies#meridian-run-notifies):
+`notifier`, `resource`, `action`, `status` (`would`, `may`, `done`, `failed`
+or `pending`) and `command`, or `null` for one not run; empty otherwise) and
+`previousGood` (the artifact hash a rollback goes back to, or `null`).
 
 Each of `analyses` has `analyzer`, `asked` (false when it could not look,
 with `error` saying why), `counts` (`critical`, `high`, `medium`, `low`,

@@ -177,6 +177,7 @@
 - [meridian inspect reads one resource through an optional plugin call](Decisions-0052-inspect-reads-one-resource-through-an-optional-plugin-call)
 - [The run id is carried in the data and read as meridian.run.id](Decisions-0053-the-run-id-is-carried-in-the-data-and-read-as-meridian-run-id)
 - [A lab is a matrix over lifecycle cases, and sweep reads the state](Decisions-0054-a-lab-is-a-matrix-over-lifecycle-cases-and-sweep-reads-the-state)
+- [Meridian runs a notify the tool cannot, after the stage applies](Decisions-0056-meridian-runs-a-notify-the-tool-cannot-after-the-stage-applies)
 
 **Planning documents**
 
