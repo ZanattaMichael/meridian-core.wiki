@@ -74,3 +74,4 @@ page it affects. The pull request template asks for it.
 | [Tool output is kept, masked, on the machine that ran it, and never in the record](Decisions-0044-tool-output-is-kept-masked-on-the-machine-that-ran) | Runs | proposed |
 | [A `--tool-debug` level is mapped by each target to its tool's own switch](Decisions-0046-a-tool-debug-level-is-mapped-by-each-target-to-its-own-switch) | Runs | proposed |
 | [Credentials come from providers, and passwords only on request](Decisions-0047-credentials-come-from-providers-and-passwords-only-on-request) | Secrets | accepted |
+| [`destroy` is an optional plugin operation, run last stage first](Decisions-0048-destroy-is-an-optional-plugin-operation-run-last-stage-first) | Orchestrator | proposed |

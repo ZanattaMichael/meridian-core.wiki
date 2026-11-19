@@ -29,7 +29,7 @@ No file is written if any stage failed or was denied (exit `1`).
 
 `apply --plan FILE` takes its inputs from the file; any given on the command line must
 match. `--resume` is not allowed. With `--output json` both carry a `plan` object
-([see](Reference-Cli-json#compile-plan-apply-drift-rollback)). A file applies once.
+([see](Reference-Cli-json#compile-plan-apply-drift-rollback-destroy)). A file applies once.
 
 ## What `apply --plan` checks
 
