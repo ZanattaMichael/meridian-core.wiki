@@ -170,6 +170,7 @@
 - [Credentials come from providers, and passwords only on request](Decisions-0047-credentials-come-from-providers-and-passwords-only-on-request)
 - [destroy is an optional plugin operation, run last stage first](Decisions-0048-destroy-is-an-optional-plugin-operation-run-last-stage-first)
 - [A failed resource is named with a fixed cause word, and the tool's words stay on the machine that ran](Decisions-0049-a-failed-resource-is-named-with-a-fixed-cause-and-its-words-stay-local)
+- [A lifecycle case provisions, verifies and always destroys](Decisions-0050-a-lifecycle-case-provisions-verifies-and-always-destroys)
 - [meridian diagnose reads the record and runs nothing](Decisions-0051-diagnose-reads-the-record-and-runs-nothing)
 
 **Planning documents**
