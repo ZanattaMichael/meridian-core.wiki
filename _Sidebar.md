@@ -179,6 +179,7 @@
 - [A lab is a matrix over lifecycle cases, and sweep reads the state](Decisions-0054-a-lab-is-a-matrix-over-lifecycle-cases-and-sweep-reads-the-state)
 - [Meridian runs a notify the tool cannot, after the stage applies](Decisions-0056-meridian-runs-a-notify-the-tool-cannot-after-the-stage-applies)
 - [Kubernetes applies dependsOn in waves and waits between them](Decisions-0057-kubernetes-applies-depends-on-in-waves-and-waits-between)
+- [A run appends its events, and is held to scale budgets](Decisions-0058-a-run-appends-its-events-and-is-held-to-scale-budgets)
 
 **Planning documents**
 
