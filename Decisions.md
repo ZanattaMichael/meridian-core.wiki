@@ -79,3 +79,4 @@ page it affects. The pull request template asks for it.
 | [A lifecycle case provisions, verifies and always destroys](Decisions-0050-a-lifecycle-case-provisions-verifies-and-always-destroys) | Testing | proposed |
 | [`meridian diagnose` reads the record and runs nothing](Decisions-0051-diagnose-reads-the-record-and-runs-nothing) | Runs | proposed |
 | [`meridian inspect` reads one resource through an optional plugin call](Decisions-0052-inspect-reads-one-resource-through-an-optional-plugin-call) | Runs | proposed |
+| [The run id is carried in the data and read as `meridian.run.id`](Decisions-0053-the-run-id-is-carried-in-the-data-and-read-as-meridian-run-id) | Language | proposed |

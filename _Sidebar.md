@@ -173,6 +173,7 @@
 - [A lifecycle case provisions, verifies and always destroys](Decisions-0050-a-lifecycle-case-provisions-verifies-and-always-destroys)
 - [meridian diagnose reads the record and runs nothing](Decisions-0051-diagnose-reads-the-record-and-runs-nothing)
 - [meridian inspect reads one resource through an optional plugin call](Decisions-0052-inspect-reads-one-resource-through-an-optional-plugin-call)
+- [The run id is carried in the data and read as meridian.run.id](Decisions-0053-the-run-id-is-carried-in-the-data-and-read-as-meridian-run-id)
 
 **Planning documents**
 
