@@ -3,8 +3,7 @@
 
 # Other editors
 
-Any editor with a Language Server Protocol client can use
-[`meridian lsp`](Tooling-Language-server). The recipe is always the same:
+Any LSP client can use [`meridian lsp`](Tooling-Language-server):
 
 - the command is `meridian lsp`;
 - attach it to YAML files (the server ignores the ones that are not Meridian
@@ -12,13 +11,9 @@ Any editor with a Language Server Protocol client can use
 - optionally pass `pluginDirs`, `lint` and `sortFields` as
   [initialization options](Tooling-Language-server#options).
 
-The configurations below follow each editor's documentation. Only the VS Code
-extension is built and tested in this repository's CI; if one of these needs
-a correction, please open an issue.
-
-For editors with no language server client, use the
-[JSON Schema](Tooling-Json-schema), and run [`meridian lint`](Tooling-Linter) and
-[`meridian fmt`](Tooling-Formatter) from the command line or a pre-commit hook.
+Only the VS Code extension is tested in CI. Without an LSP client, use the
+[JSON Schema](Tooling-Json-schema), [`meridian lint`](Tooling-Linter) and
+[`meridian fmt`](Tooling-Formatter).
 
 ## Neovim
 
@@ -38,7 +33,7 @@ vim.lsp.config('meridian', {
 vim.lsp.enable('meridian')
 ```
 
-It runs beside `yamlls` if you use that too.
+It runs beside `yamlls`.
 
 ## Helix
 
@@ -71,12 +66,11 @@ Then `M-x eglot` in a Meridian document.
 
 ## Zed, Sublime Text, Kate and others
 
-Each has a setting that maps a language to a server command. Give it
-`meridian lsp` for YAML.
+Map YAML to `meridian lsp`.
 
 ## Pre-commit
 
-To check documents before each commit, with [pre-commit](https://pre-commit.com/):
+With [pre-commit](https://pre-commit.com/):
 
 ```yaml
 repos:
@@ -94,5 +88,4 @@ repos:
         files: \.(ya?ml)$
 ```
 
-Both commands take the files pre-commit passes, and both pass over a YAML file
-that is not a Meridian document.
+Non-Meridian YAML files are skipped.
