@@ -80,3 +80,4 @@ page it affects. The pull request template asks for it.
 | [`meridian diagnose` reads the record and runs nothing](Decisions-0051-diagnose-reads-the-record-and-runs-nothing) | Runs | proposed |
 | [`meridian inspect` reads one resource through an optional plugin call](Decisions-0052-inspect-reads-one-resource-through-an-optional-plugin-call) | Runs | proposed |
 | [The run id is carried in the data and read as `meridian.run.id`](Decisions-0053-the-run-id-is-carried-in-the-data-and-read-as-meridian-run-id) | Language | proposed |
+| [A lab is a matrix over lifecycle cases, and sweep reads the state](Decisions-0054-a-lab-is-a-matrix-over-lifecycle-cases-and-sweep-reads-the-state) | Testing | proposed |

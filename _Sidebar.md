@@ -106,6 +106,7 @@
 
 - [Destroying what was applied](Operations-Destroying)
 - [Importing existing configuration](Operations-Importing)
+- [Running a lab of environments](Operations-Lab)
 - [A saved plan, and applying it from a pull request](Operations-Pull-requests)
 - [Moving a document to another tool](Operations-Retargeting)
 - [Running Meridian in a pipeline](Operations-Running-in-a-pipeline)
@@ -174,6 +175,7 @@
 - [meridian diagnose reads the record and runs nothing](Decisions-0051-diagnose-reads-the-record-and-runs-nothing)
 - [meridian inspect reads one resource through an optional plugin call](Decisions-0052-inspect-reads-one-resource-through-an-optional-plugin-call)
 - [The run id is carried in the data and read as meridian.run.id](Decisions-0053-the-run-id-is-carried-in-the-data-and-read-as-meridian-run-id)
+- [A lab is a matrix over lifecycle cases, and sweep reads the state](Decisions-0054-a-lab-is-a-matrix-over-lifecycle-cases-and-sweep-reads-the-state)
 
 **Planning documents**
 
