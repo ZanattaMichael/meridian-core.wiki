@@ -180,6 +180,7 @@
 - [Meridian runs a notify the tool cannot, after the stage applies](Decisions-0056-meridian-runs-a-notify-the-tool-cannot-after-the-stage-applies)
 - [Kubernetes applies dependsOn in waves and waits between them](Decisions-0057-kubernetes-applies-depends-on-in-waves-and-waits-between)
 - [A run appends its events, and is held to scale budgets](Decisions-0058-a-run-appends-its-events-and-is-held-to-scale-budgets)
+- [A tool that saves no plan is planned again and must match](Decisions-0059-a-tool-that-saves-no-plan-is-planned-again-and-must-match)
 
 **Planning documents**
 
