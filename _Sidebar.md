@@ -50,6 +50,7 @@
 - [Compatibility](Reference-Compatibility)
 - [Compile rules reference](Reference-Compile-rules)
 - [Error kinds and codes](Reference-Errors)
+- [The fault catalogue](Reference-Fault-catalogue)
 - [Modules](Reference-Modules)
 - [Plugin settings](Reference-Plugin-settings)
 - [Plugin signatures](Reference-Plugin-signatures)
@@ -182,6 +183,7 @@
 - [Kubernetes applies dependsOn in waves and waits between them](Decisions-0057-kubernetes-applies-depends-on-in-waves-and-waits-between)
 - [A run appends its events, and is held to scale budgets](Decisions-0058-a-run-appends-its-events-and-is-held-to-scale-budgets)
 - [A tool that saves no plan is planned again and must match](Decisions-0059-a-tool-that-saves-no-plan-is-planned-again-and-must-match)
+- [A fault is a document the lab proves per environment](Decisions-0063-a-fault-is-a-document-the-lab-proves)
 
 **Planning documents**
 
