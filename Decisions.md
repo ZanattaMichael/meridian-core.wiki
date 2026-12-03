@@ -88,4 +88,5 @@ page it affects. The pull request template asks for it.
 | [A run appends its events, and is held to scale budgets](Decisions-0058-a-run-appends-its-events-and-is-held-to-scale-budgets) | Runs | proposed |
 | [A tool that saves no plan is planned again and must match](Decisions-0059-a-tool-that-saves-no-plan-is-planned-again-and-must-match) | Runs | accepted |
 | [An `adopt: replace` removes what exists and makes it again from the document](Decisions-0060-an-adopt-replace-removes-what-exists-and-makes-it-again) | Targets | proposed |
+| [A configuration management target destroys by applying the document's inverse](Decisions-0061-a-configuration-management-target-destroys-by-applying-the-inverse) | Targets | proposed |
 | [A fault is a document the lab proves per environment](Decisions-0063-a-fault-is-a-document-the-lab-proves) | Testing | accepted |
