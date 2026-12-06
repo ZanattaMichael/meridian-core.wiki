@@ -187,6 +187,7 @@
 - [A configuration management target destroys by applying the document's inverse](Decisions-0061-a-configuration-management-target-destroys-by-applying-the-inverse)
 - [A configuration management document stores its teardown beside it, and destroy runs it](Decisions-0062-a-configuration-management-document-stores-its-teardown-beside-it-and-destroy-runs-it)
 - [A fault is a document the lab proves per environment](Decisions-0063-a-fault-is-a-document-the-lab-proves)
+- [A step's tool, endpoint and credential are checked through an optional plugin call](Decisions-0064-a-step-is-checked-through-an-optional-plugin-call)
 - [A destroy removes an adopted resource like one Meridian made](Decisions-0067-a-destroy-removes-an-adopted-resource-like-one-meridian-made)
 
 **Planning documents**
