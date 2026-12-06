@@ -91,3 +91,4 @@ page it affects. The pull request template asks for it.
 | [A configuration management target destroys by applying the document's inverse](Decisions-0061-a-configuration-management-target-destroys-by-applying-the-inverse) | Targets | proposed |
 | [A configuration management document stores its teardown beside it, and `destroy` runs it](Decisions-0062-a-configuration-management-document-stores-its-teardown-beside-it-and-destroy-runs-it) | Targets | proposed |
 | [A fault is a document the lab proves per environment](Decisions-0063-a-fault-is-a-document-the-lab-proves) | Testing | accepted |
+| [A destroy removes an adopted resource like one Meridian made](Decisions-0067-a-destroy-removes-an-adopted-resource-like-one-meridian-made) | Targets | proposed |
