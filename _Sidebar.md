@@ -188,6 +188,7 @@
 - [A configuration management document stores its teardown beside it, and destroy runs it](Decisions-0062-a-configuration-management-document-stores-its-teardown-beside-it-and-destroy-runs-it)
 - [A fault is a document the lab proves per environment](Decisions-0063-a-fault-is-a-document-the-lab-proves)
 - [A step's tool, endpoint and credential are checked through an optional plugin call](Decisions-0064-a-step-is-checked-through-an-optional-plugin-call)
+- [A plan or an apply can be narrowed to named endpoints and resources](Decisions-0066-a-plan-or-an-apply-can-be-narrowed-to-endpoints-and-resources)
 - [A destroy removes an adopted resource like one Meridian made](Decisions-0067-a-destroy-removes-an-adopted-resource-like-one-meridian-made)
 
 **Planning documents**
