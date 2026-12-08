@@ -95,3 +95,4 @@ page it affects. The pull request template asks for it.
 | [cloud-init delivers a secret file over SSH and the user-data waits for it](Decisions-0065-cloud-init-delivers-a-secret-file-over-ssh-and-the-user-data-waits) | Targets | proposed |
 | [A plan or an apply can be narrowed to named endpoints and resources](Decisions-0066-a-plan-or-an-apply-can-be-narrowed-to-endpoints-and-resources) | Runs | proposed |
 | [A destroy removes an adopted resource like one Meridian made](Decisions-0067-a-destroy-removes-an-adopted-resource-like-one-meridian-made) | Targets | proposed |
+| [A dependency or a notify can name another document](Decisions-0068-a-dependency-or-notify-can-name-another-document) | Language | proposed |
