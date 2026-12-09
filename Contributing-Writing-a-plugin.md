@@ -244,6 +244,12 @@ In `lib.rs` (published in the [capability matrix](Reference-Capability-matrix)):
   refused.
 - `settings_keys()`: accepted [`spec.settings`](Reference-Dsl#settings) keys
   (DSC: `engine`, `target`, `credential`); others are refused. Document each.
+- `tool_version()`: the version of the tool you drive, read from what you run (Terraform's
+  `terraform version -json`, Ansible's `ansible --version`). It is kept once per run in
+  `run.json` and compared by [`diagnose --against`](Reference-Cli#diagnose), so a
+  tool upgraded between two runs is named as the difference. Read it without changing
+  anything, and return an empty string rather than a guess: an unknown version is never
+  reported as a change.
 - `rules()`: tool-specific [refusal rules](#refusals).
 - `placed_text()`: the tool's expression openers besides `${` and their literal escapes,
   applied to data-placed text (Ansible `{{`, `{%`, `{#`; ARM a leading `[`). Required for any

@@ -193,6 +193,7 @@
 - [A destroy removes an adopted resource like one Meridian made](Decisions-0067-a-destroy-removes-an-adopted-resource-like-one-meridian-made)
 - [A dependency or a notify can name another document](Decisions-0068-a-dependency-or-notify-can-name-another-document)
 - [A document that must compile for every target is refused by validate --portable](Decisions-0069-a-document-that-must-compile-for-every-target-is-refused)
+- [diagnose --against compares a failed run with the last good one](Decisions-0070-diagnose-against-compares-with-the-last-good-run)
 
 **Planning documents**
 
