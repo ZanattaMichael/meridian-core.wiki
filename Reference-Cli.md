@@ -4,7 +4,7 @@
 # The `meridian` command
 
 ```
-meridian validate <files>...
+meridian validate <files>... [--portable]
 meridian compile  <files>... [-l SELECTOR] [--data FILE] [--set KEY=VALUE] [--run-id ID] [--out DIR]
 meridian plan     <files>... [-l SELECTOR] [--data FILE] [--set KEY=VALUE] [--run-id ID] [--strict-secrets] [--detailed-exitcode] [--destroy]
 meridian apply    <files>... [-l SELECTOR] [--data FILE] [--set KEY=VALUE] [--run-id ID] [--strict-secrets] [--resume | --resume=RUN] [--on-failure stop|rollback] [--stage-timeout DURATION] [--yes]
@@ -64,6 +64,20 @@ site.yaml:12:7: spec.resources[1].dependsOn: dependency cycle among 2 resources:
 ```
 
 Target checks happen in `compile` ([which check happens when](Reference-Dsl#which-check-happens-when)).
+
+`--portable` refuses a document that would compile for some targets only. Today
+that is a document carrying a `runtimeWhen`
+([lint rule](Reference-Lint#non-portable-runtime-condition)), which `ansible`, `chef`,
+`dsc` and `salt` read and every other target refuses; `meridian lint` warns
+about one, and the flag is how a project that moves a document between tools
+asks for it to be refused:
+
+```
+site.yaml:12:7: resource "svc" [non-portable-runtime-condition]: runtimeWhen ansible_os_family == 'Debian' is checked by the tool on the node ...
+```
+
+A document with no `runtimeWhen` is unaffected, and every other check `validate`
+makes runs as it did.
 
 ### `compile`
 

@@ -66,6 +66,11 @@ rw.yaml:8:7: puppet: resource "a" [unsupported-runtime-condition]: resource carr
 
 The [capability matrix](Reference-Capability-matrix) has the `runtimeWhen` column.
 
+`meridian lint` warns about a `runtimeWhen` (`non-portable-runtime-condition`,
+[lint rules](Reference-Lint#non-portable-runtime-condition)), and
+`meridian validate --portable` refuses one outright, for a project whose
+documents move between tools.
+
 A plan shows the resource as the tool's dry run does. A notified resource's
 `runtimeWhen` is not copied onto the reaction (an Ansible handler has no `when:`).
 
