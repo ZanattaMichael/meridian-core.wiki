@@ -6,7 +6,7 @@
 | | |
 |---|---|
 | Area | Secrets |
-| Status | **accepted**: the owner's direction of 2026-11-19; the parts below are not built yet |
+| Status | **accepted**: the owner's direction of 2026-11-19; the parts below are not built yet, and each lands in its own pull request with tests and docs |
 | Made in | the project thread "Expand the Meridian DSL language" |
 | Where it shows | [Secrets](Reference-Dsl-Secrets), [Credentials](Reference-Dsl-Credentials), [0029](Decisions-0029-a-cloud-credential-reaches-a-tool-in-its-environment) |
 
@@ -46,7 +46,3 @@ owner set three rules on top of that:
 - Keep only `exec` for third-party stores. It works for any store with a command line, but
   leaves the value in a child process's output, and gives a document no checked fields.
 - Drop passwords entirely. The owner chose explicit opt-in instead.
-
-## Status
-
-Accepted as direction. Each part lands in its own pull request with tests and docs.

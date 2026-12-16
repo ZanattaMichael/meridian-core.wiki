@@ -3,8 +3,8 @@
 
 # Reports and sinks
 
-Live events, report files (JSON, JUnit XML, Markdown, HTML), sinks, and a
-[report server](Reference-Report-server). Not yet: SARIF, sinks in documents, `notification.*`
+Live events, report files (JSON, JUnit XML, Markdown, HTML, SARIF), sinks, and a
+[report server](Reference-Report-server). Not yet: sinks in documents, `notification.*`
 events, a built-in HTTP client (the example sinks use `curl`). Plans:
 [reporting plan](Plans-Reporting).
 

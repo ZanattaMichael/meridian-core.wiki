@@ -704,6 +704,13 @@ remove something a branch the condition excluded never made. For that reason the
 written as plain `#!yaml`, never Jinja. The compiled artifact is unchanged: the inverse is
 written beside the forward file, `states/<document>.destroy.sls`, only when a destroy runs.
 
+`apply` also stores the inverse beside the source as a teardown document — `site.yaml` gets
+`site.teardown.yaml`, in Meridian's own DSL — and `destroy` compiles that file instead of
+deriving the states again, so a hand adjustment persists. A changed source rewrites an unedited
+teardown. An edited one is never overwritten; if its source has changed, `destroy` refuses
+it unless `--yes`. With no stored teardown, the inverse above runs
+([destroying what was applied](Operations-Destroying#which-targets-destroy), [decision 0062](Decisions-0062-a-configuration-management-document-stores-its-teardown-beside-it-and-destroy-runs-it)).
+
 ## Credentials
 
 `targetHost.credential` names the [credential](Reference-Dsl-Credentials) the host is

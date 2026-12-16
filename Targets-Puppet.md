@@ -305,6 +305,13 @@ before it reaches the node, so the compile refuses that condition rather than co
 The compiled artifact is unchanged: the inverse manifest stands in for `manifests/init.pp` only
 when a destroy runs.
 
+`apply` also stores the inverse beside the source as a teardown document — `site.yaml` gets
+`site.teardown.yaml`, in Meridian's own DSL — and `destroy` compiles that file instead of
+deriving the manifest again, so a hand adjustment persists. A changed source rewrites an unedited
+teardown. An edited one is never overwritten; if its source has changed, `destroy` refuses
+it unless `--yes`. With no stored teardown, the inverse above runs
+([destroying what was applied](Operations-Destroying#which-targets-destroy), [decision 0062](Decisions-0062-a-configuration-management-document-stores-its-teardown-beside-it-and-destroy-runs-it)).
+
 ## Settings
 
 | Variable | Meaning |

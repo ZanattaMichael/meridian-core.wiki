@@ -37,7 +37,9 @@ never the `\\?\C:\...` form, which many tools reject.
 
 **Plugin channel.** Each plugin is reached over a named pipe that refuses remote
 connections and that only your account, administrators and SYSTEM can write to (a
-private Unix socket on Linux and macOS). No network port is opened.
+private Unix socket on Linux and macOS). No network port is opened. Any other local
+account can open the pipe for reading, so it can watch a request in flight but cannot
+send one ([decision 0016](Decisions-0016-windows-pipe-readable-by-local-accounts)).
 
 ## Which targets make sense on Windows
 
