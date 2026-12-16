@@ -201,6 +201,9 @@ phase.
 - **Faults on real targets**: the catalogue proves each fault on the fake
   target today; the lab runner brings the real machines
   ([issue 238](https://github.com/ZanattaMichael/meridian-core/issues/238)).
-- **The self-hosted runner and workflow** ([issue 238](https://github.com/ZanattaMichael/meridian-core/issues/238)).
+- **The lab workflow and the registered runner**: `tools/lab/setup-runner.sh` and
+  [the lab runner page](Contributing-Lab-runner) are in the repository; the
+  workflow needs a token with `workflow` scope and the runner needs the owner's
+  registration token ([issue 238](https://github.com/ZanattaMichael/meridian-core/issues/238)).
 
 See [decision 0054](Decisions-0054-a-lab-is-a-matrix-over-lifecycle-cases-and-sweep-reads-the-state).

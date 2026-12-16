@@ -116,6 +116,7 @@
 **Contributing**
 
 - [How the documentation is published](Contributing-Documentation-site)
+- [The lab runner](Contributing-Lab-runner)
 - [Real-tool tests](Contributing-Real-tool-tests)
 - [Releasing Meridian](Contributing-Releasing)
 - [How Meridian is tested](Contributing-Testing)

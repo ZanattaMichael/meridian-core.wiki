@@ -100,6 +100,7 @@ The core knows the language; each plugin knows one tool.
 | [Writing a plugin](Contributing-Writing-a-plugin) | add a tool |
 | [How Meridian is tested](Contributing-Testing) | |
 | [Real-tool tests](Contributing-Real-tool-tests) | |
+| [The lab runner](Contributing-Lab-runner) | host spec, setup, security rules |
 | [Releasing](Contributing-Releasing) | |
 | [Documentation site](Contributing-Documentation-site) | publishing, pages, graphics |
 | [Code of Conduct](https://github.com/ZanattaMichael/meridian-core/blob/main/CODE_OF_CONDUCT.md) | |
