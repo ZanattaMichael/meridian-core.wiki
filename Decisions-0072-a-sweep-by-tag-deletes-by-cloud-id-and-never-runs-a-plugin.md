@@ -8,7 +8,7 @@
 | Area | Testing |
 | Status | **proposed**: made during the work, not yet accepted or changed by the owner |
 | Made in | issue 236, `meridian lab` (part 3) |
-| Where it shows | [Sweeping](Operations-Lab#sweeping), [`meridian lab`](Reference-Cli#lab), [Machine-readable output](Reference-Cli-json#lab-run-lab-list-lab-sweep) |
+| Where it shows | [Sweeping](Operations-Lab#sweeping), [`meridian lab`](Reference-Cli#lab), [Machine-readable output](Reference-Cli-json#lab-run-lab-list-lab-sweep-lab-report) |
 
 ## Context
 
