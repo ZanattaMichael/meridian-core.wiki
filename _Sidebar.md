@@ -156,7 +156,7 @@
 - [A cloud credential reaches a tool in its environment](Decisions-0029-a-cloud-credential-reaches-a-tool-in-its-environment)
 - [A command's JSON result is one object, and a plan with changes exits 2 only when asked](Decisions-0030-json-output-is-one-object-and-plan-exits-2-only-when-asked)
 - [Tool-wide settings live under spec.settings, not in a resource](Decisions-0031-tool-wide-settings-live-under-spec-settings)
-- [A configuration management target takes its tool's own types beside the six, and a native name a shared type has taken is written native/<name>](Decisions-0032-native-types-beside-the-six-and-a-prefix-for-colliding-names)
+- [A configuration management target takes its tool's own types beside the shared types, and a native name a shared type has taken is written native/<name>](Decisions-0032-native-types-beside-the-six-and-a-prefix-for-colliding-names)
 - [A pipeline engine is shown the events and the report, and nothing formatted a second time](Decisions-0033-annotations-come-from-events-and-the-report-only)
 - [A refusal's rule is one of a registry, and the same mistake has the same name on every target](Decisions-0034-a-refusal-rule-is-one-of-a-registry)
 - [The MCP server is a subcommand of meridian, read-only, speaking the protocol itself](Decisions-0035-the-mcp-server-is-a-read-only-subcommand)

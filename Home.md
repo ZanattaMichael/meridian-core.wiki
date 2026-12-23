@@ -69,7 +69,7 @@ The core knows the language; each plugin knows one tool.
 | Language items | [resources](Reference-Dsl-Resources), [`dependsOn`](Reference-Dsl-Dependson), [`notifies`](Reference-Dsl-Notifies), [conditions](Reference-Dsl-Conditions), [references](Reference-Dsl-References), [outputs and hand-offs](Reference-Dsl-Outputs-and-hand-offs) |
 | Language by segment | [configuration management](Reference-Dsl-Configuration-management), [infrastructure as code](Reference-Dsl-Infrastructure-as-code), [containerization](Reference-Dsl-Containerization), [container orchestration](Reference-Dsl-Container-orchestration) |
 | [Common infrastructure types](Reference-Dsl-Common-infrastructure-types) | `network`, `subnet`, `firewall`, `address`, `vm` |
-| [Resource types](Reference-Resource-types) | the six shared configuration management types |
+| [Resource types](Reference-Resource-types) | the nine shared configuration management types |
 | [Modules](Reference-Modules) | manifest, sources, versions, lockfile |
 | [Lint rules](Reference-Lint) | |
 | [Compile rules](Reference-Compile-rules) | |

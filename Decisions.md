@@ -74,7 +74,7 @@ the parts are, what it costs — goes under one of the three as a `###`.
 | [The common infrastructure types are a small core, checked once and mapped by each target per cloud](Decisions-0040-common-infrastructure-types-are-a-small-core-mapped-per-cloud) | Targets | proposed |
 | [A key reaches a host through an agent Meridian starts](Decisions-0028-a-key-reaches-a-host-through-an-agent-meridian-starts) | Targets | proposed |
 | [A cloud credential reaches a tool in its environment](Decisions-0029-a-cloud-credential-reaches-a-tool-in-its-environment) | Targets | proposed |
-| [A configuration management target takes its tool's own types beside the six, and a colliding name is written `native/<name>`](Decisions-0032-native-types-beside-the-six-and-a-prefix-for-colliding-names) | Targets | proposed |
+| [A configuration management target takes its tool's own types beside the shared types, and a colliding name is written `native/<name>`](Decisions-0032-native-types-beside-the-six-and-a-prefix-for-colliding-names) | Targets | proposed |
 | [A tool's published schema file is fetched over HTTPS, pinned by its hash, and the last copy stands in offline](Decisions-0036-a-published-schema-file-is-fetched-over-https-pinned-by-hash-and-reused-offline) | Tooling | proposed |
 | [Tool schemas travel as signed OCI bundles, chosen by the types the documents use and pinned by digest](Decisions-0041-tool-schemas-travel-as-signed-oci-bundles-chosen-by-the-types-the-documents-use) | Tooling | proposed |
 | [`adopt` is a field of the resource, and each target says how it adopts](Decisions-0042-adopt-is-a-resource-field-and-a-target-says-how-it-adopts) | Language | proposed |
