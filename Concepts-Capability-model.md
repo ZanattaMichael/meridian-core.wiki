@@ -25,7 +25,7 @@ Each plugin declares:
 is generated from them.
 
 The configuration management category holds `ansible`, `chef`, `puppet`, `openvox`,
-`salt` and `dsc`, which compile the six shared types into a state language, and
+`salt` and `dsc`, which compile the nine shared types into a state language, and
 `cloud-init`, which configures a machine on its first boot
 ([why it sits there](Decisions-0006-cloud-init-is-configuration-management)).
 

@@ -46,6 +46,7 @@
 - [Failure causes](Reference-Failure-causes)
 - [Lint rules](Reference-Lint)
 - [Analyzers](Reference-Analyzers)
+- [Changelog](Reference-Changelog)
 - [Machine-readable output: --output json](Reference-Cli-json)
 - [Compatibility](Reference-Compatibility)
 - [Compile rules reference](Reference-Compile-rules)
@@ -105,6 +106,7 @@
 
 **Operations**
 
+- [Deploying a platform across tools](Operations-Deploying-a-platform)
 - [Destroying what was applied](Operations-Destroying)
 - [Importing existing configuration](Operations-Importing)
 - [Running a lab of environments](Operations-Lab)
