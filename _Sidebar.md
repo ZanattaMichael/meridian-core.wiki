@@ -197,6 +197,7 @@
 - [diagnose --against compares a failed run with the last good one](Decisions-0070-diagnose-against-compares-with-the-last-good-run)
 - [A probe is its own call, and it shares Check's result](Decisions-0071-a-probe-is-its-own-call-and-shares-checks-result)
 - [A sweep by tag deletes by cloud id and never runs a plugin](Decisions-0072-a-sweep-by-tag-deletes-by-cloud-id-and-never-runs-a-plugin)
+- [A stored teardown is the inverse of what the apply compiled](Decisions-0074-a-stored-teardown-is-the-inverse-of-what-the-apply-compiled)
 
 **Planning documents**
 
